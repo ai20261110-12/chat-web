@@ -1,0 +1,95 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-scale-05);
+  padding: 0 var(--spacing-scale-10);
+  border-radius: var(--radius-control-full);
+  border: 1px solid transparent;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 120ms ease, border-color 120ms ease, filter 120ms ease;
+}
+
+.medium {
+  height: 32px;
+}
+
+.small {
+  height: 28px;
+}
+
+.iconOnly {
+  padding: 0;
+}
+
+.medium.iconOnly {
+  width: 32px;
+}
+
+.small.iconOnly {
+  width: 28px;
+}
+
+/* Main */
+.main {
+  background: var(--surface-brand-primary);
+  color: var(--foreground-neutral-inverse);
+}
+
+/* Alternative */
+.alternative {
+  background: var(--surface-neutral-tertiary);
+  color: var(--foreground-neutral-secondary);
+}
+
+/* Outlined */
+.outlined {
+  background: var(--surface-neutral-secondary);
+  border-color: var(--border-neutral-primary);
+  color: var(--foreground-neutral-secondary);
+}
+
+/* Ghost */
+.ghost {
+  background: transparent;
+  color: var(--foreground-neutral-secondary);
+}
+
+/* Disabled — Figma State=Disabled */
+.button:disabled {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.main:disabled,
+.alternative:disabled {
+  background: var(--surface-neutral-primary);
+}
+
+.outlined:disabled {
+  background: var(--surface-neutral-primary);
+  border-color: var(--border-neutral-secondary);
+}
+
+/*
+ * Hover/Pressed — 디자인에 정의 없음(조사 문서 M4).
+ * 기존 토큰만 사용한 임시 규칙.
+ */
+.main:not(:disabled):hover {
+  filter: brightness(0.93);
+}
+
+.alternative:not(:disabled):hover,
+.ghost:not(:disabled):hover {
+  background: var(--surface-neutral-tertiary);
+  color: var(--foreground-neutral-primary);
+}
+
+.outlined:not(:disabled):hover {
+  border-color: var(--border-neutral-strong);
+  color: var(--foreground-neutral-primary);
+}
+
+.button:not(:disabled):active {
+  filter: brightness(0.9);
+}

@@ -1,0 +1,24 @@
+.main {
+  position: relative;
+  min-height: 100vh;
+  margin-left: 76px;
+  padding: 0 var(--spacing-scale-20);
+}
+
+.column {
+  width: 100%;
+  max-width: 756px;
+  margin: 0 auto;
+}
+
+.disclaimer {
+  text-align: center;
+  color: var(--foreground-neutral-tertiary);
+}
+
+@media (max-width: 640px) {
+  .main {
+    margin-left: 0;
+    padding: 0 var(--spacing-scale-15) 56px;
+  }
+}

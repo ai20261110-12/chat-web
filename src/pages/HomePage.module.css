@@ -1,0 +1,62 @@
+/* 1024px 높이 기준 상단 245px (= 24vh) */
+.page {
+  padding-top: max(96px, min(245px, 24vh));
+  padding-bottom: var(--spacing-scale-25);
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+}
+
+.greeting {
+  display: flex;
+  gap: 10px;
+  color: var(--foreground-neutral-primary);
+}
+
+.highlight,
+.question {
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.highlight {
+  background-image: linear-gradient(
+    to right,
+    var(--foreground-primary-gradation-highlight-from),
+    var(--foreground-primary-gradation-highlight-to)
+  );
+}
+
+.question {
+  width: 240px;
+  background-image: linear-gradient(
+    to right,
+    var(--foreground-primary-gradation-heading-from),
+    var(--foreground-primary-gradation-heading-via) 50%,
+    var(--foreground-primary-gradation-heading-to)
+  );
+}
+
+.subtext {
+  padding-top: 16px;
+  color: var(--foreground-neutral-tertiary);
+}
+
+.prompts {
+  padding-top: 26px;
+}
+
+.refresh {
+  padding-top: 18px;
+}
+
+.input {
+  padding-top: 34px;
+}
+
+.disclaimer {
+  margin-top: 55px;
+}

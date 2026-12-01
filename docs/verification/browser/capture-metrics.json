@@ -1,0 +1,210 @@
+[
+  {
+    "scene": "home",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "search-01-default",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "search-02-typing",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "search-03-category-open",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "search-04-filter-open",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "search-05-loading",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "search-06-results",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "search-07-no-results",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "search-08-error",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "search-09-empty-history",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "chat-grid",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "chat-rolling",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "chat-accordion",
+    "viewport": "pc",
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "innerW": 1440,
+    "innerH": 1024
+  },
+  {
+    "scene": "home",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1211,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "search-01-default",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1137,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "search-02-typing",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1137,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "search-03-category-open",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1137,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "search-04-filter-open",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1137,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "search-05-loading",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1496,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "search-06-results",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1506,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "search-07-no-results",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 825,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "search-08-error",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1247,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "search-09-empty-history",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 835,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "chat-grid",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1582,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "chat-rolling",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 989,
+    "innerW": 375,
+    "innerH": 812
+  },
+  {
+    "scene": "chat-accordion",
+    "viewport": "mobile",
+    "scrollW": 375,
+    "scrollH": 1170,
+    "innerW": 375,
+    "innerH": 812
+  }
+]

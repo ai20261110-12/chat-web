@@ -1,0 +1,33 @@
+.controls {
+  position: absolute;
+  top: 20px;
+  right: 12px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  /* 디자인 raw 값 8px (spacing 토큰 외) */
+  gap: 8px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+  color: var(--foreground-neutral-secondary);
+  white-space: nowrap;
+}
+
+.status img {
+  display: block;
+}
+
+.toggle {
+  display: block;
+  width: 60px;
+  height: 28px;
+  border-radius: var(--radius-control-full);
+}
+
+.toggle img {
+  display: block;
+}

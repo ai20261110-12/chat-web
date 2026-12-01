@@ -1,0 +1,88 @@
+/* 페이지 스크롤 + 하단 Composer sticky 고정 (대화가 짧으면 Composer 는 화면 하단) */
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-top: 70px;
+}
+
+.conversation {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-25);
+  padding-bottom: var(--spacing-scale-25);
+}
+
+.footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  background: var(--surface-neutral-primary);
+}
+
+.userBubble {
+  align-self: flex-end;
+  max-width: 100%;
+  padding: var(--spacing-scale-10) var(--spacing-scale-15);
+  background: var(--surface-neutral-primary);
+  border: 1px solid var(--border-neutral-primary);
+  border-radius: var(--radius-container-medium);
+  color: var(--foreground-neutral-primary);
+}
+
+.assistant {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-15);
+}
+
+.assistantHeader {
+  display: flex;
+  gap: var(--spacing-scale-10);
+}
+
+.assistantName {
+  /* 디자인은 surface/brand/primary 토큰을 글자색으로 사용 (조사 문서 R5) */
+  color: var(--surface-brand-primary);
+}
+
+.meta {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.thinking {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+  color: var(--foreground-neutral-secondary);
+}
+
+.answer {
+  color: var(--foreground-neutral-secondary);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-scale-10);
+}
+
+.userBubble {
+  scroll-margin-top: 70px;
+}
+
+.disclaimer {
+  margin: 0;
+  padding: var(--spacing-scale-20) 0 var(--spacing-scale-25);
+}
+
+@media (max-width: 640px) {
+  .page {
+    min-height: calc(100vh - 56px);
+  }
+
+  .footer {
+    bottom: 56px;
+  }
+}

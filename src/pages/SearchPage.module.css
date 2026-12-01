@@ -1,0 +1,110 @@
+/* 1024px 높이 기준 상단 170px (≈ 16.6vh) */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-25);
+  padding-top: max(80px, min(170px, 17vh));
+  padding-bottom: var(--spacing-scale-25);
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-15);
+}
+
+.subtext {
+  color: var(--foreground-neutral-tertiary);
+}
+
+/* Search Bar */
+.searchBar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+  width: 100%;
+  padding: var(--spacing-scale-10) var(--spacing-scale-10) var(--spacing-scale-10)
+    var(--spacing-scale-20);
+  background: var(--surface-neutral-primary);
+  border: 1px solid var(--border-neutral-primary);
+  border-radius: var(--radius-container-medium);
+  transition: border-color 120ms ease;
+}
+
+/* 검색 02~04: 입력 중·메뉴 열림 → border-strong */
+.searchBar:focus-within {
+  border-color: var(--border-neutral-strong);
+}
+
+.searchIcon {
+  color: var(--icon-neutral-secondary);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--foreground-neutral-primary);
+}
+
+.input::placeholder {
+  color: var(--foreground-neutral-secondary);
+}
+
+.input:focus-visible {
+  box-shadow: none;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+}
+
+/* Sections */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-10);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 18px;
+}
+
+.sectionTitle {
+  color: var(--foreground-neutral-secondary);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-scale-10);
+  list-style: none;
+}
+
+.more {
+  display: flex;
+  justify-content: center;
+}
+
+.disclaimer {
+  /* 콘텐츠 하단에서 약 55px — section gap 25 + 30 */
+  margin-top: 30px;
+}
+
+@media (max-width: 640px) {
+  .searchBar {
+    flex-wrap: wrap;
+  }
+
+  .filters {
+    order: 3;
+    width: 100%;
+  }
+}

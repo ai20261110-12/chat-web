@@ -1,0 +1,1248 @@
+﻿<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <frame id="1003:78" name="light/AImain" x="0" y="63" width="1440" height="1024">
+    <instance id="1003:79" name="Sidebar" x="0" y="0" width="76" height="1024" />
+    <frame id="1003:80" name="Content" x="380" y="245" width="756" height="490">
+      <frame id="1003:81" name="Heading" x="0" y="0" width="756" height="56">
+        <frame id="1003:82" name="Line 1" x="0" y="0" width="235" height="28">
+          <text id="1003:83" name="안녕하세요," x="0" y="0" width="129" height="28" />
+          <text id="1003:84" name="이승연님" x="139" y="0" width="96" height="28" />
+        </frame>
+        <text id="1003:85" name="무엇이 궁금하신가요?" x="0" y="28" width="240" height="28" />
+      </frame>
+      <frame id="1003:86" name="Subtext" x="0" y="56" width="756" height="58">
+        <text id="1003:87" name="자주 쓰는 질문을 선택하거나 직접 질문을 입력해 보세요" x="0" y="16" width="151" height="42" />
+      </frame>
+      <frame id="1003:88" name="Prompt Cards" x="0" y="114" width="756" height="138">
+        <frame id="1003:89" name="Row" x="0" y="26" width="756" height="112">
+          <instance id="1003:90" name="Card" x="0" y="0" width="180" height="112" />
+          <instance id="1003:91" name="Card" x="192" y="0" width="180" height="112" />
+          <instance id="1003:92" name="Card" x="384" y="0" width="180" height="112" />
+          <instance id="1003:93" name="Card" x="576" y="0" width="180" height="112" />
+        </frame>
+      </frame>
+      <frame id="1003:94" name="Refresh" x="0" y="252" width="756" height="46">
+        <instance id="1003:95" name="추천 질문 새로고침" x="0" y="18" width="135" height="28" />
+      </frame>
+      <frame id="1003:96" name="Input" x="0" y="298" width="756" height="192">
+        <instance id="1003:97" name="Input Box" x="0" y="34" width="756" height="158" />
+      </frame>
+    </frame>
+    <text id="1003:98" name="Disclaimer" x="661" y="790" width="196" height="18" />
+    <frame id="1003:99" name="System Controls" x="1265" y="20" width="163" height="28">
+      <frame id="1003:100" name="Engine Status" x="0" y="0" width="163" height="28">
+        <instance id="1003:101" name="Engine Status" x="0" y="5" width="95" height="18" />
+        <instance id="1003:102" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+      </frame>
+    </frame>
+    <frame id="1003:103" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+    <ellipse id="1003:106" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+  </frame>
+  <symbol id="1003:107" name="Icon/arrow-right" x="1890" y="75" width="14" height="14" />
+  <symbol id="1003:110" name="Icon/chevron-down" x="1938" y="75" width="14" height="14" />
+  <symbol id="1003:112" name="Icon/refresh-cw" x="1986" y="75" width="14" height="14" />
+  <symbol id="1003:115" name="Icon/circle-plus" x="2034" y="75" width="14" height="14" />
+  <symbol id="1003:118" name="Icon/image" x="2082" y="75" width="14" height="14" />
+  <symbol id="1003:122" name="Icon/layers" x="2130" y="75" width="14" height="14" />
+  <symbol id="1003:126" name="Icon/search" x="2178" y="75" width="14" height="14" />
+  <symbol id="1003:129" name="Icon/book-open" x="1890" y="123" width="14" height="14" />
+  <symbol id="1003:132" name="Icon/message-square" x="1938" y="123" width="14" height="14" />
+  <symbol id="1003:135" name="Icon/activity" x="1986" y="123" width="14" height="14" />
+  <symbol id="1003:137" name="Icon/file-text" x="2034" y="123" width="14" height="14" />
+  <symbol id="1003:141" name="Icon/trending-up" x="2082" y="123" width="14" height="14" />
+  <symbol id="1003:145" name="Icon/shield-check" x="2130" y="123" width="14" height="14" />
+  <frame id="1003:148" name="Button" x="1890" y="197" width="926" height="256">
+    <symbol id="1003:149" name="Type=Main, Size=Medium, State=Default, Icon only=False" x="28" y="28" width="63" height="32" />
+    <symbol id="1003:153" name="Type=Main, Size=Medium, State=Default, Icon only=True" x="138" y="28" width="32" height="32" />
+    <symbol id="1003:157" name="Type=Main, Size=Medium, State=Disabled, Icon only=False" x="248" y="28" width="63" height="32" />
+    <symbol id="1003:161" name="Type=Main, Size=Medium, State=Disabled, Icon only=True" x="358" y="28" width="32" height="32" />
+    <symbol id="1003:165" name="Type=Main, Size=Small, State=Default, Icon only=False" x="468" y="28" width="62" height="28" />
+    <symbol id="1003:169" name="Type=Main, Size=Small, State=Default, Icon only=True" x="578" y="28" width="28" height="28" />
+    <symbol id="1003:173" name="Type=Main, Size=Small, State=Disabled, Icon only=False" x="688" y="28" width="62" height="28" />
+    <symbol id="1003:177" name="Type=Main, Size=Small, State=Disabled, Icon only=True" x="798" y="28" width="28" height="28" />
+    <symbol id="1003:181" name="Type=Alternative, Size=Medium, State=Default, Icon only=False" x="28" y="84" width="63" height="32" />
+    <symbol id="1003:185" name="Type=Alternative, Size=Medium, State=Default, Icon only=True" x="138" y="84" width="32" height="32" />
+    <symbol id="1003:189" name="Type=Alternative, Size=Medium, State=Disabled, Icon only=False" x="248" y="84" width="63" height="32" />
+    <symbol id="1003:193" name="Type=Alternative, Size=Medium, State=Disabled, Icon only=True" x="358" y="84" width="32" height="32" />
+    <symbol id="1003:197" name="Type=Alternative, Size=Small, State=Default, Icon only=False" x="468" y="84" width="62" height="28" />
+    <symbol id="1003:201" name="Type=Alternative, Size=Small, State=Default, Icon only=True" x="578" y="84" width="28" height="28" />
+    <symbol id="1003:205" name="Type=Alternative, Size=Small, State=Disabled, Icon only=False" x="688" y="84" width="62" height="28" />
+    <symbol id="1003:209" name="Type=Alternative, Size=Small, State=Disabled, Icon only=True" x="798" y="84" width="28" height="28" />
+    <symbol id="1003:213" name="Type=Outlined, Size=Medium, State=Default, Icon only=False" x="28" y="140" width="65" height="32" />
+    <symbol id="1003:217" name="Type=Outlined, Size=Medium, State=Default, Icon only=True" x="138" y="140" width="32" height="32" />
+    <symbol id="1003:221" name="Type=Outlined, Size=Medium, State=Disabled, Icon only=False" x="248" y="140" width="65" height="32" />
+    <symbol id="1003:225" name="Type=Outlined, Size=Medium, State=Disabled, Icon only=True" x="358" y="140" width="32" height="32" />
+    <symbol id="1003:229" name="Type=Outlined, Size=Small, State=Default, Icon only=False" x="468" y="140" width="64" height="28" />
+    <symbol id="1003:233" name="Type=Outlined, Size=Small, State=Default, Icon only=True" x="578" y="140" width="28" height="28" />
+    <symbol id="1003:237" name="Type=Outlined, Size=Small, State=Disabled, Icon only=False" x="688" y="140" width="64" height="28" />
+    <symbol id="1003:241" name="Type=Outlined, Size=Small, State=Disabled, Icon only=True" x="798" y="140" width="28" height="28" />
+    <symbol id="1003:245" name="Type=Ghost, Size=Medium, State=Default, Icon only=False" x="28" y="196" width="63" height="32" />
+    <symbol id="1003:249" name="Type=Ghost, Size=Medium, State=Default, Icon only=True" x="138" y="196" width="32" height="32" />
+    <symbol id="1003:253" name="Type=Ghost, Size=Medium, State=Disabled, Icon only=False" x="248" y="196" width="63" height="32" />
+    <symbol id="1003:257" name="Type=Ghost, Size=Medium, State=Disabled, Icon only=True" x="358" y="196" width="32" height="32" />
+    <symbol id="1003:261" name="Type=Ghost, Size=Small, State=Default, Icon only=False" x="468" y="196" width="62" height="28" />
+    <symbol id="1003:265" name="Type=Ghost, Size=Small, State=Default, Icon only=True" x="578" y="196" width="28" height="28" />
+    <symbol id="1003:269" name="Type=Ghost, Size=Small, State=Disabled, Icon only=False" x="688" y="196" width="62" height="28" />
+    <symbol id="1003:273" name="Type=Ghost, Size=Small, State=Disabled, Icon only=True" x="798" y="196" width="28" height="28" />
+  </frame>
+  <frame id="1003:277" name="Card/Prompt" x="1890" y="513" width="440" height="168">
+    <symbol id="1003:278" name="State=Default" x="28" y="28" width="180" height="112" />
+    <symbol id="1003:281" name="State=Disabled" x="232" y="28" width="180" height="112" />
+  </frame>
+  <frame id="1003:284" name="Status/Engine" x="1890" y="741" width="284" height="74">
+    <symbol id="1003:285" name="Status=Connected" x="28" y="28" width="95" height="18" />
+    <symbol id="1003:288" name="Status=Disconnected" x="147" y="28" width="95" height="18" />
+  </frame>
+  <frame id="1003:291" name="Field/Composer" x="1890" y="875" width="812" height="424">
+    <symbol id="1003:292" name="State=Default" x="28" y="28" width="756" height="158" />
+    <symbol id="1003:303" name="State=Disabled" x="28" y="210" width="756" height="158" />
+  </frame>
+  <symbol id="1003:314" name="Logo" x="2685" y="1299" width="34" height="34" />
+  <symbol id="1003:323" name="Sidebar" x="2741" y="1333" width="76" height="1024" />
+  <frame id="1003:329" name="Menu/List" x="1890" y="1815" width="432" height="164">
+    <symbol id="1003:330" name="Size=Medium" x="28" y="28" width="176" height="108" />
+    <symbol id="1003:334" name="Size=Small" x="228" y="28" width="176" height="96" />
+  </frame>
+  <symbol id="1003:338" name="Icon/sun" x="329" y="0" width="16" height="16" />
+  <symbol id="1003:341" name="Icon/moon" x="329" y="0" width="16" height="16" />
+  <frame id="1003:343" name="Toggle" x="1890" y="1619" width="368" height="84">
+    <symbol id="1003:344" name="Mode=Light, State=Default" x="28" y="28" width="60" height="28" />
+    <symbol id="1003:347" name="Mode=Light, State=Disabled" x="112" y="28" width="60" height="28" />
+    <symbol id="1003:350" name="Mode=Dark, State=Default" x="196" y="28" width="60" height="28" />
+    <symbol id="1003:353" name="Mode=Dark, State=Disabled" x="280" y="28" width="60" height="28" />
+  </frame>
+  <frame id="1003:356" name="Field/Select" x="1890" y="1359" width="668" height="224">
+    <symbol id="1003:357" name="Size=Medium, State=Default, Value=Placeholder" x="28" y="28" width="120" height="32" />
+    <symbol id="1003:361" name="Size=Medium, State=Default, Value=Selected" x="188" y="28" width="120" height="32" />
+    <symbol id="1003:365" name="Size=Medium, State=Open, Value=Placeholder" x="348" y="28" width="122" height="32" />
+    <symbol id="1003:369" name="Size=Medium, State=Open, Value=Selected" x="508" y="28" width="122" height="32" />
+    <symbol id="1003:373" name="Size=Medium, State=Disabled, Value=Placeholder" x="28" y="84" width="122" height="32" />
+    <symbol id="1003:377" name="Size=Medium, State=Disabled, Value=Selected" x="188" y="84" width="122" height="32" />
+    <symbol id="1003:381" name="Size=Small, State=Default, Value=Placeholder" x="348" y="84" width="117" height="28" />
+    <symbol id="1003:385" name="Size=Small, State=Default, Value=Selected" x="508" y="84" width="117" height="28" />
+    <symbol id="1003:389" name="Size=Small, State=Open, Value=Placeholder" x="28" y="140" width="119" height="28" />
+    <symbol id="1003:393" name="Size=Small, State=Open, Value=Selected" x="188" y="140" width="119" height="28" />
+    <symbol id="1003:397" name="Size=Small, State=Disabled, Value=Placeholder" x="348" y="140" width="119" height="28" />
+    <symbol id="1003:401" name="Size=Small, State=Disabled, Value=Selected" x="508" y="140" width="119" height="28" />
+  </frame>
+  <section id="1005:292" name="검색 페이지 (Search) — 단계별 화면" x="0" y="2600" width="13960" height="1224">
+    <frame id="1005:293" name="light/Search-01-Default" x="100" y="100" width="1440" height="1024">
+      <instance id="1005:294" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1005:357" name="Content" x="380" y="170" width="756" height="399">
+        <frame id="1005:358" name="Heading" x="0" y="0" width="756" height="64">
+          <text id="1005:359" name="Title" x="0" y="0" width="245" height="28" />
+          <text id="1005:360" name="Subtext" x="0" y="43" width="281" height="21" />
+        </frame>
+        <frame id="1005:361" name="Search Bar" x="0" y="89" width="756" height="54">
+          <instance id="1005:366" name="Category" x="21" y="11" width="120" height="32" />
+          <instance id="1005:377" name="Filter" x="151" y="11" width="90" height="32" />
+          <instance id="1005:362" name="Search Icon" x="251" y="20" width="14" height="14" />
+          <text id="1005:365" name="Keyword" x="275" y="16.5" width="416" height="21" />
+          <instance id="1005:385" name="Search Button" x="701" y="11" width="44" height="32" />
+        </frame>
+        <frame id="1005:393" name="인기 키워드" x="0" y="168" width="756" height="56">
+          <frame id="1005:394" name="Title Row" x="0" y="0" width="756" height="18">
+            <text id="1005:395" name="Title" x="0" y="0" width="55" height="18" />
+          </frame>
+          <frame id="1005:396" name="Keywords" x="0" y="28" width="756" height="28">
+            <instance id="1005:397" name="설비 가동률" x="0" y="0" width="81" height="28" />
+            <instance id="1005:405" name="불량률 추이" x="91" y="0" width="81" height="28" />
+            <instance id="1005:412" name="자재 입고량" x="182" y="0" width="81" height="28" />
+            <instance id="1005:419" name="에너지 사용량" x="273" y="0" width="93" height="28" />
+            <instance id="1005:426" name="라인별 생산량" x="376" y="0" width="93" height="28" />
+            <instance id="1005:433" name="안전 점검 이행률" x="479" y="0" width="107" height="28" />
+          </frame>
+        </frame>
+        <frame id="1005:448" name="최근에 만든 그래프" x="0" y="249" width="756" height="150">
+          <frame id="1005:449" name="Title Row" x="0" y="0" width="756" height="28">
+            <text id="1005:450" name="Title" x="0" y="5" width="89" height="18" />
+            <instance id="1005:440" name="전체 보기" x="688" y="0" width="68" height="28" />
+          </frame>
+          <frame id="1005:451" name="Card Row" x="0" y="38" width="756" height="112">
+            <instance id="1005:452" name="Card" x="0" y="0" width="181.5" height="112" />
+            <instance id="1005:459" name="Card" x="191.5" y="0" width="181.5" height="112" />
+            <instance id="1005:464" name="Card" x="383" y="0" width="181.5" height="112" />
+            <instance id="1005:471" name="Card" x="574.5" y="0" width="181.5" height="112" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="1005:313" name="Disclaimer" x="661" y="624" width="196" height="18" />
+      <frame id="1005:314" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1005:315" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1005:316" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1005:317" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1005:318" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1005:321" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+    <frame id="1005:477" name="light/Search-02-Typing" x="1640" y="100" width="1440" height="1024">
+      <instance id="1005:478" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1005:539" name="Content" x="380" y="170" width="756" height="399">
+        <frame id="1005:540" name="Heading" x="0" y="0" width="756" height="64">
+          <text id="1005:541" name="Title" x="0" y="0" width="245" height="28" />
+          <text id="1005:542" name="Subtext" x="0" y="43" width="281" height="21" />
+        </frame>
+        <frame id="1005:543" name="Search Bar" x="0" y="89" width="756" height="54">
+          <instance id="1005:544" name="Search Icon" x="21" y="20" width="14" height="14" />
+          <text id="1005:547" name="Keyword" x="45" y="16.5" width="416" height="21" />
+          <instance id="1005:548" name="Category" x="471" y="11" width="120" height="32" />
+          <instance id="1005:559" name="Filter" x="601" y="11" width="90" height="32" />
+          <instance id="1005:567" name="Search Button" x="701" y="11" width="44" height="32" />
+        </frame>
+        <frame id="1005:575" name="인기 키워드" x="0" y="168" width="756" height="56">
+          <frame id="1005:576" name="Title Row" x="0" y="0" width="756" height="18">
+            <text id="1005:577" name="Title" x="0" y="0" width="55" height="18" />
+          </frame>
+          <frame id="1005:578" name="Keywords" x="0" y="28" width="756" height="28">
+            <instance id="1005:579" name="설비 가동률" x="0" y="0" width="81" height="28" />
+            <instance id="1005:586" name="불량률 추이" x="91" y="0" width="81" height="28" />
+            <instance id="1005:593" name="자재 입고량" x="182" y="0" width="81" height="28" />
+            <instance id="1005:600" name="에너지 사용량" x="273" y="0" width="93" height="28" />
+            <instance id="1005:607" name="라인별 생산량" x="376" y="0" width="93" height="28" />
+            <instance id="1005:614" name="안전 점검 이행률" x="479" y="0" width="107" height="28" />
+          </frame>
+        </frame>
+        <frame id="1005:628" name="최근에 만든 그래프" x="0" y="249" width="756" height="150">
+          <frame id="1005:629" name="Title Row" x="0" y="0" width="756" height="28">
+            <text id="1005:630" name="Title" x="0" y="5" width="89" height="18" />
+            <instance id="1005:621" name="전체 보기" x="688" y="0" width="68" height="28" />
+          </frame>
+          <frame id="1005:631" name="Card Row" x="0" y="38" width="756" height="112">
+            <instance id="1005:632" name="Card" x="0" y="0" width="181.5" height="112" />
+            <instance id="1005:639" name="Card" x="191.5" y="0" width="181.5" height="112" />
+            <instance id="1005:644" name="Card" x="383" y="0" width="181.5" height="112" />
+            <instance id="1005:651" name="Card" x="574.5" y="0" width="181.5" height="112" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="1005:497" name="Disclaimer" x="661" y="624" width="196" height="18" />
+      <frame id="1005:498" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1005:499" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1005:500" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1005:501" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1005:502" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1005:505" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+    <frame id="1005:657" name="light/Search-03-Category-Open" x="3180" y="100" width="1440" height="1024">
+      <instance id="1005:658" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1005:719" name="Content" x="380" y="170" width="756" height="399">
+        <frame id="1005:720" name="Heading" x="0" y="0" width="756" height="64">
+          <text id="1005:721" name="Title" x="0" y="0" width="245" height="28" />
+          <text id="1005:722" name="Subtext" x="0" y="43" width="281" height="21" />
+        </frame>
+        <frame id="1005:723" name="Search Bar" x="0" y="89" width="756" height="54">
+          <instance id="1005:724" name="Search Icon" x="21" y="20" width="14" height="14" />
+          <text id="1005:727" name="Keyword" x="45" y="16.5" width="414" height="21" />
+          <instance id="1005:728" name="Category" x="469" y="11" width="122" height="32" />
+          <instance id="1005:739" name="Filter" x="601" y="11" width="90" height="32" />
+          <instance id="1005:747" name="Search Button" x="701" y="11" width="44" height="32" />
+        </frame>
+        <frame id="1005:754" name="인기 키워드" x="0" y="168" width="756" height="56">
+          <frame id="1005:755" name="Title Row" x="0" y="0" width="756" height="18">
+            <text id="1005:756" name="Title" x="0" y="0" width="55" height="18" />
+          </frame>
+          <frame id="1005:757" name="Keywords" x="0" y="28" width="756" height="28">
+            <instance id="1005:758" name="설비 가동률" x="0" y="0" width="81" height="28" />
+            <instance id="1005:765" name="불량률 추이" x="91" y="0" width="81" height="28" />
+            <instance id="1005:772" name="자재 입고량" x="182" y="0" width="81" height="28" />
+            <instance id="1005:779" name="에너지 사용량" x="273" y="0" width="93" height="28" />
+            <instance id="1005:786" name="라인별 생산량" x="376" y="0" width="93" height="28" />
+            <instance id="1005:793" name="안전 점검 이행률" x="479" y="0" width="107" height="28" />
+          </frame>
+        </frame>
+        <frame id="1005:807" name="최근에 만든 그래프" x="0" y="249" width="756" height="150">
+          <frame id="1005:808" name="Title Row" x="0" y="0" width="756" height="28">
+            <text id="1005:809" name="Title" x="0" y="5" width="89" height="18" />
+            <instance id="1005:800" name="전체 보기" x="688" y="0" width="68" height="28" />
+          </frame>
+          <frame id="1005:810" name="Card Row" x="0" y="38" width="756" height="112">
+            <instance id="1005:811" name="Card" x="0" y="0" width="181.5" height="112" />
+            <instance id="1005:818" name="Card" x="191.5" y="0" width="181.5" height="112" />
+            <instance id="1005:823" name="Card" x="383" y="0" width="181.5" height="112" />
+            <instance id="1005:830" name="Card" x="574.5" y="0" width="181.5" height="112" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="1005:677" name="Disclaimer" x="661" y="624" width="196" height="18" />
+      <frame id="1005:678" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1005:679" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1005:680" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1005:681" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1005:682" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1005:685" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+      <instance id="1005:836" name="Dropdown Menu" x="849" y="307" width="176" height="108" />
+    </frame>
+    <frame id="1005:846" name="light/Search-04-Filter-Open" x="4720" y="100" width="1440" height="1024">
+      <instance id="1005:847" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1005:908" name="Content" x="380" y="170" width="756" height="399">
+        <frame id="1005:909" name="Heading" x="0" y="0" width="756" height="64">
+          <text id="1005:910" name="Title" x="0" y="0" width="245" height="28" />
+          <text id="1005:911" name="Subtext" x="0" y="43" width="281" height="21" />
+        </frame>
+        <frame id="1005:912" name="Search Bar" x="0" y="89" width="756" height="54">
+          <instance id="1005:913" name="Search Icon" x="21" y="20" width="14" height="14" />
+          <text id="1005:916" name="Keyword" x="45" y="16.5" width="414" height="21" />
+          <instance id="1005:917" name="Category" x="469" y="11" width="120" height="32" />
+          <instance id="1005:928" name="Filter" x="599" y="11" width="92" height="32" />
+          <instance id="1005:936" name="Search Button" x="701" y="11" width="44" height="32" />
+        </frame>
+        <frame id="1005:943" name="인기 키워드" x="0" y="168" width="756" height="56">
+          <frame id="1005:944" name="Title Row" x="0" y="0" width="756" height="18">
+            <text id="1005:945" name="Title" x="0" y="0" width="55" height="18" />
+          </frame>
+          <frame id="1005:946" name="Keywords" x="0" y="28" width="756" height="28">
+            <instance id="1005:947" name="설비 가동률" x="0" y="0" width="81" height="28" />
+            <instance id="1005:954" name="불량률 추이" x="91" y="0" width="81" height="28" />
+            <instance id="1005:961" name="자재 입고량" x="182" y="0" width="81" height="28" />
+            <instance id="1005:968" name="에너지 사용량" x="273" y="0" width="93" height="28" />
+            <instance id="1005:975" name="라인별 생산량" x="376" y="0" width="93" height="28" />
+            <instance id="1005:982" name="안전 점검 이행률" x="479" y="0" width="107" height="28" />
+          </frame>
+        </frame>
+        <frame id="1005:996" name="최근에 만든 그래프" x="0" y="249" width="756" height="150">
+          <frame id="1005:997" name="Title Row" x="0" y="0" width="756" height="28">
+            <text id="1005:998" name="Title" x="0" y="5" width="89" height="18" />
+            <instance id="1005:989" name="전체 보기" x="688" y="0" width="68" height="28" />
+          </frame>
+          <frame id="1005:999" name="Card Row" x="0" y="38" width="756" height="112">
+            <instance id="1005:1000" name="Card" x="0" y="0" width="181.5" height="112" />
+            <instance id="1005:1007" name="Card" x="191.5" y="0" width="181.5" height="112" />
+            <instance id="1005:1012" name="Card" x="383" y="0" width="181.5" height="112" />
+            <instance id="1005:1019" name="Card" x="574.5" y="0" width="181.5" height="112" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="1005:866" name="Disclaimer" x="661" y="624" width="196" height="18" />
+      <frame id="1005:867" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1005:868" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1005:869" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1005:870" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1005:871" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1005:874" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+      <instance id="1005:1025" name="Dropdown Menu" x="979" y="307" width="176" height="108" />
+    </frame>
+    <frame id="1005:1035" name="light/Search-05-Loading" x="6260" y="100" width="1440" height="1024">
+      <instance id="1005:1036" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1005:1097" name="Content" x="380" y="170" width="756" height="430">
+        <frame id="1005:1098" name="Heading" x="0" y="0" width="756" height="64">
+          <text id="1005:1099" name="Title" x="0" y="0" width="245" height="28" />
+          <text id="1005:1100" name="Subtext" x="0" y="43" width="281" height="21" />
+        </frame>
+        <frame id="1005:1101" name="Search Bar" x="0" y="89" width="756" height="54">
+          <instance id="1005:1102" name="Search Icon" x="21" y="20" width="14" height="14" />
+          <text id="1005:1105" name="Keyword" x="45" y="16.5" width="412" height="21" />
+          <instance id="1005:1106" name="Category" x="467" y="11" width="120" height="32" />
+          <instance id="1005:1117" name="Filter" x="597" y="11" width="94" height="32" />
+          <instance id="1005:1125" name="Search Button" x="701" y="11" width="44" height="32" />
+        </frame>
+        <frame id="1005:1132" name="&#39;가동률&#39; 검색 중…" x="0" y="168" width="756" height="262">
+          <frame id="1005:1133" name="Title Row" x="0" y="0" width="756" height="18">
+            <text id="1005:1134" name="Title" x="0" y="0" width="86" height="18" />
+          </frame>
+          <frame id="1005:1135" name="Card Row" x="0" y="28" width="756" height="112">
+            <instance id="1005:1136" name="Card" x="0" y="0" width="181.5" height="112" />
+            <instance id="1005:1143" name="Card" x="191.5" y="0" width="181.5" height="112" />
+            <instance id="1005:1150" name="Card" x="383" y="0" width="181.5" height="112" />
+            <instance id="1005:1157" name="Card" x="574.5" y="0" width="181.5" height="112" />
+          </frame>
+          <frame id="1005:1164" name="Card Row" x="0" y="150" width="756" height="112">
+            <instance id="1005:1165" name="Card" x="0" y="0" width="181.5" height="112" />
+            <instance id="1005:1172" name="Card" x="191.5" y="0" width="181.5" height="112" />
+            <instance id="1005:1179" name="Card" x="383" y="0" width="181.5" height="112" />
+            <instance id="1005:1186" name="Card" x="574.5" y="0" width="181.5" height="112" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="1005:1055" name="Disclaimer" x="661" y="655" width="196" height="18" />
+      <frame id="1005:1056" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1005:1057" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1005:1058" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1005:1059" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1005:1060" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1005:1063" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+    <frame id="1005:1193" name="light/Search-06-Results" x="7800" y="100" width="1440" height="1024">
+      <instance id="1005:1194" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1005:1255" name="Content" x="380" y="170" width="756" height="478">
+        <frame id="1005:1256" name="Heading" x="0" y="0" width="756" height="64">
+          <text id="1005:1257" name="Title" x="0" y="0" width="245" height="28" />
+          <text id="1005:1258" name="Subtext" x="0" y="43" width="281" height="21" />
+        </frame>
+        <frame id="1005:1259" name="Search Bar" x="0" y="89" width="756" height="54">
+          <instance id="1005:1260" name="Search Icon" x="21" y="20" width="14" height="14" />
+          <text id="1005:1263" name="Keyword" x="45" y="16.5" width="412" height="21" />
+          <instance id="1005:1264" name="Category" x="467" y="11" width="120" height="32" />
+          <instance id="1005:1275" name="Filter" x="597" y="11" width="94" height="32" />
+          <instance id="1005:1283" name="Search Button" x="701" y="11" width="44" height="32" />
+        </frame>
+        <frame id="1005:1298" name="&#39;가동률&#39; 검색 결과 8건" x="0" y="168" width="756" height="310">
+          <frame id="1005:1299" name="Title Row" x="0" y="0" width="756" height="28">
+            <text id="1005:1300" name="Title" x="0" y="5" width="105" height="18" />
+            <instance id="1005:1290" name="Sort" x="683" y="0" width="73" height="28" />
+          </frame>
+          <frame id="1005:1301" name="Card Row" x="0" y="38" width="756" height="112">
+            <instance id="1005:1302" name="Card" x="0" y="0" width="181.5" height="112" />
+            <instance id="1005:1309" name="Card" x="191.5" y="0" width="181.5" height="112" />
+            <instance id="1005:1314" name="Card" x="383" y="0" width="181.5" height="112" />
+            <instance id="1005:1321" name="Card" x="574.5" y="0" width="181.5" height="112" />
+          </frame>
+          <frame id="1005:1326" name="Card Row" x="0" y="160" width="756" height="112">
+            <instance id="1005:1327" name="Card" x="0" y="0" width="181.5" height="112" />
+            <instance id="1005:1334" name="Card" x="191.5" y="0" width="181.5" height="112" />
+            <instance id="1005:1339" name="Card" x="383" y="0" width="181.5" height="112" />
+            <instance id="1005:1345" name="Card" x="574.5" y="0" width="181.5" height="112" />
+          </frame>
+          <frame id="1005:1352" name="More" x="0" y="282" width="756" height="28">
+            <instance id="1005:1353" name="결과 더 보기" x="335.5" y="0" width="85" height="28" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="1005:1213" name="Disclaimer" x="661" y="703" width="196" height="18" />
+      <frame id="1005:1214" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1005:1215" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1005:1216" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1005:1217" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1005:1218" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1005:1221" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+    <frame id="1005:1360" name="light/Search-07-No-Results" x="9340" y="100" width="1440" height="1024">
+      <instance id="1005:1361" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1005:1422" name="Content" x="380" y="170" width="756" height="435">
+        <frame id="1005:1423" name="Heading" x="0" y="0" width="756" height="64">
+          <text id="1005:1424" name="Title" x="0" y="0" width="245" height="28" />
+          <text id="1005:1425" name="Subtext" x="0" y="43" width="281" height="21" />
+        </frame>
+        <frame id="1005:1426" name="Search Bar" x="0" y="89" width="756" height="54">
+          <instance id="1005:1427" name="Search Icon" x="21" y="20" width="14" height="14" />
+          <text id="1005:1430" name="Keyword" x="45" y="16.5" width="421" height="21" />
+          <instance id="1005:1431" name="Category" x="476" y="11" width="120" height="32" />
+          <instance id="1005:1442" name="Filter" x="606" y="11" width="85" height="32" />
+          <instance id="1005:1450" name="Search Button" x="701" y="11" width="44" height="32" />
+        </frame>
+        <frame id="1005:1466" name="Empty State" x="0" y="168" width="756" height="186">
+          <instance id="1005:1467" name="Icon Button" x="362" y="26" width="32" height="32" />
+          <frame id="1005:1475" name="Message" x="222" y="73" width="312" height="44">
+            <text id="1005:1476" name="Title" x="38" y="0" width="236" height="21" />
+            <text id="1005:1477" name="Description" x="0" y="26" width="312" height="18" />
+          </frame>
+          <frame id="1005:1478" name="Actions" x="328" y="132" width="100" height="28">
+            <instance id="1005:1457" name="필터 초기화" x="0" y="0" width="100" height="28" />
+          </frame>
+        </frame>
+        <frame id="1005:1479" name="이런 키워드로 검색해 보세요" x="0" y="379" width="756" height="56">
+          <frame id="1005:1480" name="Title Row" x="0" y="0" width="756" height="18">
+            <text id="1005:1481" name="Title" x="0" y="0" width="133" height="18" />
+          </frame>
+          <frame id="1005:1482" name="Keywords" x="0" y="28" width="756" height="28">
+            <instance id="1005:1483" name="설비 가동률" x="0" y="0" width="81" height="28" />
+            <instance id="1005:1490" name="불량률 추이" x="91" y="0" width="81" height="28" />
+            <instance id="1005:1497" name="자재 입고량" x="182" y="0" width="81" height="28" />
+            <instance id="1005:1504" name="에너지 사용량" x="273" y="0" width="93" height="28" />
+            <instance id="1005:1511" name="라인별 생산량" x="376" y="0" width="93" height="28" />
+            <instance id="1005:1518" name="안전 점검 이행률" x="479" y="0" width="107" height="28" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="1005:1380" name="Disclaimer" x="661" y="660" width="196" height="18" />
+      <frame id="1005:1381" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1005:1382" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1005:1383" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1005:1384" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1005:1385" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1005:1388" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+    <frame id="1005:1525" name="light/Search-08-Error" x="10880" y="100" width="1440" height="1024">
+      <instance id="1005:1526" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1005:1587" name="Content" x="380" y="170" width="756" height="547">
+        <frame id="1005:1588" name="Heading" x="0" y="0" width="756" height="64">
+          <text id="1005:1589" name="Title" x="0" y="0" width="245" height="28" />
+          <text id="1005:1590" name="Subtext" x="0" y="43" width="281" height="21" />
+        </frame>
+        <frame id="1005:1591" name="Search Bar" x="0" y="89" width="756" height="54">
+          <instance id="1005:1592" name="Search Icon" x="21" y="20" width="14" height="14" />
+          <text id="1005:1595" name="Keyword" x="45" y="16.5" width="416" height="21" />
+          <instance id="1005:1596" name="Category" x="471" y="11" width="120" height="32" />
+          <instance id="1005:1607" name="Filter" x="601" y="11" width="90" height="32" />
+          <instance id="1005:1615" name="Search Button" x="701" y="11" width="44" height="32" />
+        </frame>
+        <frame id="1005:1631" name="Empty State" x="0" y="168" width="756" height="204">
+          <instance id="1005:1632" name="Icon Button" x="362" y="26" width="32" height="32" />
+          <frame id="1005:1639" name="Message" x="249.5" y="73" width="257" height="62">
+            <text id="1005:1640" name="Title" x="47" y="0" width="163" height="21" />
+            <text id="1005:1641" name="Description" x="0" y="26" width="257" height="36" />
+          </frame>
+          <frame id="1005:1642" name="Actions" x="333.5" y="150" width="89" height="28">
+            <instance id="1005:1622" name="다시 시도" x="0" y="0" width="89" height="28" />
+          </frame>
+        </frame>
+        <frame id="1005:1650" name="최근에 만든 그래프" x="0" y="397" width="756" height="150">
+          <frame id="1005:1651" name="Title Row" x="0" y="0" width="756" height="28">
+            <text id="1005:1652" name="Title" x="0" y="5" width="89" height="18" />
+            <instance id="1005:1643" name="전체 보기" x="688" y="0" width="68" height="28" />
+          </frame>
+          <frame id="1005:1653" name="Card Row" x="0" y="38" width="756" height="112">
+            <instance id="1005:1654" name="Card" x="0" y="0" width="181.5" height="112" />
+            <instance id="1005:1661" name="Card" x="191.5" y="0" width="181.5" height="112" />
+            <instance id="1005:1666" name="Card" x="383" y="0" width="181.5" height="112" />
+            <instance id="1005:1673" name="Card" x="574.5" y="0" width="181.5" height="112" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="1005:1545" name="Disclaimer" x="661" y="772" width="196" height="18" />
+      <frame id="1005:1546" name="System Controls" x="1251" y="20" width="177" height="28">
+        <frame id="1005:1547" name="Engine Status" x="0" y="0" width="177" height="28">
+          <instance id="1005:1548" name="Engine Status" x="0" y="5" width="109" height="18" />
+          <instance id="1005:1549" name="Toggle / Theme" x="117" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1005:1550" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1005:1553" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+    <frame id="1005:1683" name="light/Search-09-Empty-History" x="12420" y="100" width="1440" height="1024">
+      <instance id="1005:1684" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1005:1745" name="Content" x="380" y="170" width="756" height="463">
+        <frame id="1005:1746" name="Heading" x="0" y="0" width="756" height="64">
+          <text id="1005:1747" name="Title" x="0" y="0" width="245" height="28" />
+          <text id="1005:1748" name="Subtext" x="0" y="43" width="281" height="21" />
+        </frame>
+        <frame id="1005:1749" name="Search Bar" x="0" y="89" width="756" height="54">
+          <instance id="1005:1750" name="Search Icon" x="21" y="20" width="14" height="14" />
+          <text id="1005:1753" name="Keyword" x="45" y="16.5" width="416" height="21" />
+          <instance id="1005:1754" name="Category" x="471" y="11" width="120" height="32" />
+          <instance id="1005:1765" name="Filter" x="601" y="11" width="90" height="32" />
+          <instance id="1005:1773" name="Search Button" x="701" y="11" width="44" height="32" />
+        </frame>
+        <frame id="1005:1780" name="인기 키워드" x="0" y="168" width="756" height="56">
+          <frame id="1005:1781" name="Title Row" x="0" y="0" width="756" height="18">
+            <text id="1005:1782" name="Title" x="0" y="0" width="55" height="18" />
+          </frame>
+          <frame id="1005:1783" name="Keywords" x="0" y="28" width="756" height="28">
+            <instance id="1005:1784" name="설비 가동률" x="0" y="0" width="81" height="28" />
+            <instance id="1005:1791" name="불량률 추이" x="91" y="0" width="81" height="28" />
+            <instance id="1005:1798" name="자재 입고량" x="182" y="0" width="81" height="28" />
+            <instance id="1005:1805" name="에너지 사용량" x="273" y="0" width="93" height="28" />
+            <instance id="1005:1812" name="라인별 생산량" x="376" y="0" width="93" height="28" />
+            <instance id="1005:1819" name="안전 점검 이행률" x="479" y="0" width="107" height="28" />
+          </frame>
+        </frame>
+        <frame id="1005:1826" name="최근에 만든 그래프" x="0" y="249" width="756" height="214">
+          <frame id="1005:1827" name="Title Row" x="0" y="0" width="756" height="18">
+            <text id="1005:1828" name="Title" x="0" y="0" width="89" height="18" />
+          </frame>
+          <frame id="1005:1836" name="Empty State" x="0" y="28" width="756" height="186">
+            <instance id="1005:1837" name="Icon Button" x="362" y="26" width="32" height="32" />
+            <frame id="1005:1846" name="Message" x="234.5" y="73" width="287" height="44">
+              <text id="1005:1847" name="Title" x="74" y="0" width="139" height="21" />
+              <text id="1005:1848" name="Description" x="0" y="26" width="287" height="18" />
+            </frame>
+            <frame id="1005:1849" name="Actions" x="319" y="132" width="118" height="28">
+              <instance id="1005:1829" name="그래프 만들러 가기" x="0" y="0" width="118" height="28" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <text id="1005:1703" name="Disclaimer" x="661" y="688" width="196" height="18" />
+      <frame id="1005:1704" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1005:1705" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1005:1706" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1005:1707" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1005:1708" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1005:1711" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+  </section>
+  <section id="1006:1076" name="채팅 — 월별 크레딧 사용량 보고서" x="0" y="4000" width="4720" height="1224">
+    <frame id="1006:1077" name="light/ChatList-Credit-Report" x="100" y="100" width="1440" height="1024">
+      <instance id="1006:1078" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1006:1141" name="Content" x="380" y="70" width="756" height="891">
+        <frame id="1006:1142" name="Conversation" x="0" y="0" width="756" height="708">
+          <frame id="1006:1177" name="User Turn" x="0" y="0" width="756" height="43">
+            <frame id="1006:1178" name="Chat Bubble" x="332" y="0" width="424" height="43">
+              <text id="1006:1179" name="Message" x="16" y="11" width="392" height="21" />
+            </frame>
+          </frame>
+          <frame id="1006:1180" name="AI Turn" x="0" y="68" width="756" height="609">
+            <frame id="1006:1181" name="AI Message Header" x="0" y="0" width="190" height="18">
+              <text id="1006:1182" name="Name" x="0" y="0" width="75" height="18" />
+              <text id="1006:1183" name="Meta" x="85" y="0" width="105" height="18" />
+            </frame>
+            <frame id="1006:1184" name="Thinking Step" x="0" y="33" width="131" height="18">
+              <ellipse id="1006:1185" name="Dot" x="0" y="5.5" width="7" height="7" />
+              <text id="1006:1186" name="Label" x="17" y="0" width="114" height="18" />
+            </frame>
+            <text id="1006:1187" name="Answer" x="0" y="66" width="756" height="63" />
+            <frame id="1006:1188" name="Chart Proposals" x="0" y="144" width="756" height="422">
+              <frame id="1006:1189" name="Row 1" x="0" y="0" width="756" height="206">
+                <frame id="1006:1191" name="Chart Card" x="0" y="0" width="373" height="206">
+                  <frame id="1006:1192" name="Header" x="16" y="16" width="341" height="44">
+                    <text id="1006:1193" name="Title" x="0" y="0" width="101" height="21" />
+                    <text id="1006:1194" name="Subtitle" x="0" y="26" width="189" height="18" />
+                  </frame>
+                  <frame id="1006:1195" name="Chart Area" x="16" y="70" width="341" height="120">
+                    <frame id="1006:1196" name="6월" x="0" y="41" width="32" height="79">
+                      <text id="1006:1197" name="Value" x="0" y="0" width="32" height="18" />
+                      <rounded-rectangle id="1006:1198" name="Bar" x="2" y="23" width="28" height="33" />
+                      <text id="1006:1199" name="Month" x="7" y="61" width="18" height="18" />
+                    </frame>
+                    <frame id="1006:1200" name="7월" x="62" y="35" width="31" height="85">
+                      <text id="1006:1201" name="Value" x="0" y="0" width="31" height="18" />
+                      <rounded-rectangle id="1006:1202" name="Bar" x="1.5" y="23" width="28" height="39" />
+                      <text id="1006:1203" name="Month" x="7" y="67" width="17" height="18" />
+                    </frame>
+                    <frame id="1006:1204" name="8월" x="123" y="31" width="33" height="89">
+                      <text id="1006:1205" name="Value" x="0" y="0" width="33" height="18" />
+                      <rounded-rectangle id="1006:1206" name="Bar" x="2.5" y="23" width="28" height="43" />
+                      <text id="1006:1207" name="Month" x="7.5" y="71" width="18" height="18" />
+                    </frame>
+                    <frame id="1006:1208" name="9월" x="186" y="47" width="31" height="73">
+                      <text id="1006:1209" name="Value" x="0" y="0" width="31" height="18" />
+                      <rounded-rectangle id="1006:1210" name="Bar" x="1.5" y="23" width="28" height="27" />
+                      <text id="1006:1211" name="Month" x="6.5" y="55" width="18" height="18" />
+                    </frame>
+                    <frame id="1006:1212" name="10월" x="247" y="18" width="33" height="102">
+                      <text id="1006:1213" name="Value" x="0" y="0" width="33" height="18" />
+                      <rounded-rectangle id="1006:1214" name="Bar" x="2.5" y="23" width="28" height="56" />
+                      <text id="1006:1215" name="Month" x="4.5" y="84" width="24" height="18" />
+                    </frame>
+                    <frame id="1006:1216" name="11월" x="310" y="8" width="31" height="112">
+                      <text id="1006:1217" name="Value" x="0" y="0" width="31" height="18" />
+                      <rounded-rectangle id="1006:1218" name="Bar" x="1.5" y="23" width="28" height="66" />
+                      <text id="1006:1219" name="Month" x="4.5" y="94" width="22" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="1006:1220" name="Chart Card" x="383" y="0" width="373" height="206">
+                  <frame id="1006:1221" name="Header" x="16" y="16" width="341" height="44">
+                    <text id="1006:1222" name="Title" x="0" y="0" width="89" height="21" />
+                    <text id="1006:1223" name="Subtitle" x="0" y="26" width="186" height="18" />
+                  </frame>
+                  <frame id="1006:1224" name="Chart Area" x="16" y="70" width="341" height="120">
+                    <rounded-rectangle id="1006:1225" name="Grid" x="0" y="92" width="343" height="1" />
+                    <rounded-rectangle id="1006:1226" name="Grid" x="0" y="54" width="343" height="1" />
+                    <rounded-rectangle id="1006:1227" name="Grid" x="0" y="16" width="343" height="1" />
+                    <vector id="1006:1228" name="Average" x="0" y="50.76363754272461" width="343" height="0" />
+                    <vector id="1006:1229" name="Line" x="18" y="11.054545402526855" width="307" height="70.25454711914062" />
+                    <ellipse id="1006:1230" name="Point" x="14.5" y="66.35454559326172" width="7" height="7" />
+                    <text id="1006:1231" name="Month" x="0" y="102" width="36" height="18" />
+                    <ellipse id="1006:1232" name="Point" x="75.9000015258789" y="57.19091033935547" width="7" height="7" />
+                    <text id="1006:1233" name="Month" x="61.400001525878906" y="102" width="36" height="18" />
+                    <ellipse id="1006:1234" name="Point" x="137.3000030517578" y="48.79090881347656" width="7" height="7" />
+                    <text id="1006:1235" name="Month" x="122.80000305175781" y="102" width="36" height="18" />
+                    <ellipse id="1006:1236" name="Point" x="198.6999969482422" y="77.80908966064453" width="7" height="7" />
+                    <text id="1006:1237" name="Month" x="184.1999969482422" y="102" width="36" height="18" />
+                    <ellipse id="1006:1238" name="Point" x="260.1000061035156" y="25.881818771362305" width="7" height="7" />
+                    <text id="1006:1239" name="Month" x="245.60000610351562" y="102" width="36" height="18" />
+                    <ellipse id="1006:1240" name="Point" x="321.5" y="7.5545454025268555" width="7" height="7" />
+                    <text id="1006:1241" name="Month" x="307" y="102" width="36" height="18" />
+                    <text id="1006:1242" name="Change" x="265" y="5.0545454025268555" width="31" height="18" />
+                    <text id="1006:1243" name="Drop" x="188.1999969482422" y="87.30908966064453" width="31" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1006:1190" name="Row 2" x="0" y="216" width="756" height="206">
+                <frame id="1006:1244" name="Chart Card" x="0" y="0" width="373" height="206">
+                  <frame id="1006:1245" name="Header" x="16" y="16" width="341" height="44">
+                    <text id="1006:1246" name="Title" x="0" y="0" width="127" height="21" />
+                    <text id="1006:1247" name="Subtitle" x="0" y="26" width="216" height="18" />
+                  </frame>
+                  <frame id="1006:1248" name="Chart Area" x="16" y="70" width="341" height="120">
+                    <frame id="1006:1249" name="Donut" x="49.5" y="5" width="110" height="110">
+                      <ellipse id="1006:1250" name="채팅 분석" x="0" y="0" width="110" height="110" />
+                      <ellipse id="1006:1251" name="그래프 생성" x="0" y="0" width="110" height="110" />
+                      <ellipse id="1006:1252" name="보고서 작성" x="0" y="0" width="110" height="110" />
+                      <ellipse id="1006:1253" name="기타" x="0" y="0" width="110" height="110" />
+                      <text id="1006:1254" name="Total" x="0" y="36" width="110" height="21" />
+                      <text id="1006:1255" name="Unit" x="0" y="57" width="110" height="18" />
+                    </frame>
+                    <frame id="1006:1256" name="Legend" x="184.5" y="9" width="107" height="102">
+                      <frame id="1006:1257" name="채팅 분석" x="0" y="0" width="97" height="18">
+                        <ellipse id="1006:1258" name="Dot" x="0" y="5.5" width="7" height="7" />
+                        <text id="1006:1259" name="Label" x="17" y="0" width="45" height="18" />
+                        <text id="1006:1260" name="Value" x="72" y="0" width="25" height="18" />
+                      </frame>
+                      <frame id="1006:1261" name="그래프 생성" x="0" y="28" width="107" height="18">
+                        <ellipse id="1006:1262" name="Dot" x="0" y="5.5" width="7" height="7" />
+                        <text id="1006:1263" name="Label" x="17" y="0" width="55" height="18" />
+                        <text id="1006:1264" name="Value" x="82" y="0" width="25" height="18" />
+                      </frame>
+                      <frame id="1006:1265" name="보고서 작성" x="0" y="56" width="106" height="18">
+                        <ellipse id="1006:1266" name="Dot" x="0" y="5.5" width="7" height="7" />
+                        <text id="1006:1267" name="Label" x="17" y="0" width="55" height="18" />
+                        <text id="1006:1268" name="Value" x="82" y="0" width="24" height="18" />
+                      </frame>
+                      <frame id="1006:1269" name="기타" x="0" y="84" width="72" height="18">
+                        <ellipse id="1006:1270" name="Dot" x="0" y="5.5" width="7" height="7" />
+                        <text id="1006:1271" name="Label" x="17" y="0" width="21" height="18" />
+                        <text id="1006:1272" name="Value" x="48" y="0" width="24" height="18" />
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="1006:1273" name="Chart Card" x="383" y="0" width="373" height="206">
+                  <frame id="1006:1274" name="Header" x="16" y="16" width="341" height="44">
+                    <text id="1006:1275" name="Title" x="0" y="0" width="127" height="21" />
+                    <text id="1006:1276" name="Subtitle" x="0" y="26" width="215" height="18" />
+                  </frame>
+                  <frame id="1006:1277" name="Chart Area" x="16" y="70" width="341" height="120">
+                    <frame id="1006:1278" name="Legend" x="0" y="0" width="159" height="18">
+                      <frame id="1006:1279" name="생산팀" x="0" y="0" width="43" height="18">
+                        <ellipse id="1006:1280" name="Dot" x="0" y="5.5" width="7" height="7" />
+                        <text id="1006:1281" name="Label" x="12" y="0" width="31" height="18" />
+                      </frame>
+                      <frame id="1006:1282" name="품질팀" x="58" y="0" width="43" height="18">
+                        <ellipse id="1006:1283" name="Dot" x="0" y="5.5" width="7" height="7" />
+                        <text id="1006:1284" name="Label" x="12" y="0" width="31" height="18" />
+                      </frame>
+                      <frame id="1006:1285" name="설비팀" x="116" y="0" width="43" height="18">
+                        <ellipse id="1006:1286" name="Dot" x="0" y="5.5" width="7" height="7" />
+                        <text id="1006:1287" name="Label" x="12" y="0" width="31" height="18" />
+                      </frame>
+                    </frame>
+                    <frame id="1006:1288" name="Bars" x="0" y="28" width="341" height="92">
+                      <frame id="1006:1289" name="6월" x="0" y="40" width="28" height="52">
+                        <frame id="1006:1290" name="Stack" x="0" y="0" width="28" height="29">
+                          <rounded-rectangle id="1006:1291" name="설비팀" x="0" y="0" width="28" height="5" />
+                          <rounded-rectangle id="1006:1292" name="품질팀" x="0" y="5" width="28" height="9" />
+                          <rounded-rectangle id="1006:1293" name="생산팀" x="0" y="14" width="28" height="15" />
+                        </frame>
+                        <text id="1006:1294" name="Month" x="5" y="34" width="18" height="18" />
+                      </frame>
+                      <frame id="1006:1295" name="7월" x="62.599998474121094" y="36" width="28" height="56">
+                        <frame id="1006:1296" name="Stack" x="0" y="0" width="28" height="33">
+                          <rounded-rectangle id="1006:1297" name="설비팀" x="0" y="0" width="28" height="6" />
+                          <rounded-rectangle id="1006:1298" name="품질팀" x="0" y="6" width="28" height="10" />
+                          <rounded-rectangle id="1006:1299" name="생산팀" x="0" y="16" width="28" height="17" />
+                        </frame>
+                        <text id="1006:1300" name="Month" x="5.5" y="38" width="17" height="18" />
+                      </frame>
+                      <frame id="1006:1301" name="8월" x="125.19999694824219" y="32" width="28" height="60">
+                        <frame id="1006:1302" name="Stack" x="0" y="0" width="28" height="37">
+                          <rounded-rectangle id="1006:1303" name="설비팀" x="0" y="0" width="28" height="8" />
+                          <rounded-rectangle id="1006:1304" name="품질팀" x="0" y="8" width="28" height="11" />
+                          <rounded-rectangle id="1006:1305" name="생산팀" x="0" y="19" width="28" height="18" />
+                        </frame>
+                        <text id="1006:1306" name="Month" x="5" y="42" width="18" height="18" />
+                      </frame>
+                      <frame id="1006:1307" name="9월" x="187.79998779296875" y="46" width="28" height="46">
+                        <frame id="1006:1308" name="Stack" x="0" y="0" width="28" height="23">
+                          <rounded-rectangle id="1006:1309" name="설비팀" x="0" y="0" width="28" height="4" />
+                          <rounded-rectangle id="1006:1310" name="품질팀" x="0" y="4" width="28" height="6" />
+                          <rounded-rectangle id="1006:1311" name="생산팀" x="0" y="10" width="28" height="13" />
+                        </frame>
+                        <text id="1006:1312" name="Month" x="5" y="28" width="18" height="18" />
+                      </frame>
+                      <frame id="1006:1313" name="10월" x="250.39999389648438" y="20" width="28" height="72">
+                        <frame id="1006:1314" name="Stack" x="0" y="0" width="28" height="49">
+                          <rounded-rectangle id="1006:1315" name="설비팀" x="0" y="0" width="28" height="9" />
+                          <rounded-rectangle id="1006:1316" name="품질팀" x="0" y="9" width="28" height="16" />
+                          <rounded-rectangle id="1006:1317" name="생산팀" x="0" y="25" width="28" height="24" />
+                        </frame>
+                        <text id="1006:1318" name="Month" x="2" y="54" width="24" height="18" />
+                      </frame>
+                      <frame id="1006:1319" name="11월" x="313" y="11" width="28" height="81">
+                        <frame id="1006:1320" name="Stack" x="0" y="0" width="28" height="58">
+                          <rounded-rectangle id="1006:1321" name="설비팀" x="0" y="0" width="28" height="13" />
+                          <rounded-rectangle id="1006:1322" name="품질팀" x="0" y="13" width="28" height="18" />
+                          <rounded-rectangle id="1006:1323" name="생산팀" x="0" y="31" width="28" height="27" />
+                        </frame>
+                        <text id="1006:1324" name="Month" x="3" y="63" width="22" height="18" />
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1006:1325" name="Actions" x="0" y="581" width="420" height="28">
+              <instance id="1006:1326" name="4개 그래프로 보고서 만들기" x="0" y="0" width="163" height="28" />
+              <instance id="1006:1334" name="다시 답변 받기" x="173" y="0" width="113" height="28" />
+              <instance id="1006:1344" name="데이터 표로 보기" x="296" y="0" width="124" height="28" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="1006:1143" name="Chat Input" x="0" y="733" width="756" height="158" />
+      </frame>
+      <text id="1006:1097" name="Disclaimer" x="661" y="981" width="196" height="18" />
+      <frame id="1006:1098" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1006:1099" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1006:1100" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1006:1101" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1006:1102" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1006:1105" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+    <frame id="1007:1157" name="light/ChatList-Credit-Report-Rolling" x="1640" y="100" width="1440" height="1024">
+      <instance id="1007:1158" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1007:1159" name="Content" x="380" y="70" width="756" height="891">
+        <frame id="1007:1160" name="Conversation" x="0" y="0" width="756" height="708">
+          <frame id="1007:1161" name="User Turn" x="0" y="0" width="756" height="43">
+            <frame id="1007:1162" name="Chat Bubble" x="332" y="0" width="424" height="43">
+              <text id="1007:1163" name="Message" x="16" y="11" width="392" height="21" />
+            </frame>
+          </frame>
+          <frame id="1007:1164" name="AI Turn" x="0" y="68" width="756" height="448">
+            <frame id="1007:1165" name="AI Message Header" x="0" y="0" width="190" height="18">
+              <text id="1007:1166" name="Name" x="0" y="0" width="75" height="18" />
+              <text id="1007:1167" name="Meta" x="85" y="0" width="105" height="18" />
+            </frame>
+            <frame id="1007:1168" name="Thinking Step" x="0" y="33" width="131" height="18">
+              <ellipse id="1007:1169" name="Dot" x="0" y="5.5" width="7" height="7" />
+              <text id="1007:1170" name="Label" x="17" y="0" width="114" height="18" />
+            </frame>
+            <text id="1007:1171" name="Answer" x="0" y="66" width="756" height="63" />
+            <frame id="1007:1351" name="Chart Carousel" x="0" y="144" width="756" height="261">
+              <frame id="1007:1352" name="Carousel Header" x="0" y="0" width="756" height="28">
+                <text id="1007:1353" name="Label" x="0" y="5" width="125" height="18" />
+                <frame id="1007:1354" name="Controls" x="642" y="0" width="114" height="28">
+                  <text id="1007:1355" name="Page" x="0" y="5" width="38" height="18" />
+                  <instance id="1007:1356" name="이전" x="76" y="28" width="28" height="28" />
+                  <instance id="1007:1364" name="다음" x="86" y="1.7763568394002505e-15" width="28" height="28" />
+                </frame>
+              </frame>
+              <frame id="1007:1372" name="Viewport" x="0" y="38" width="756" height="206">
+                <frame id="1007:1373" name="Track" x="0" y="0" width="1390" height="206">
+                  <frame id="1007:1174" name="Chart Card" x="0" y="0" width="340" height="206">
+                    <frame id="1007:1175" name="Header" x="16" y="16" width="308" height="44">
+                      <text id="1007:1176" name="Title" x="0" y="0" width="101" height="21" />
+                      <text id="1007:1177" name="Subtitle" x="0" y="26" width="189" height="18" />
+                    </frame>
+                    <frame id="1007:1178" name="Chart Area" x="16" y="70" width="308" height="120">
+                      <frame id="1007:1179" name="6월" x="0" y="41" width="32" height="79">
+                        <text id="1007:1180" name="Value" x="0" y="0" width="32" height="18" />
+                        <rounded-rectangle id="1007:1181" name="Bar" x="2" y="23" width="28" height="33" />
+                        <text id="1007:1182" name="Month" x="7" y="61" width="18" height="18" />
+                      </frame>
+                      <frame id="1007:1183" name="7월" x="55.400001525878906" y="35" width="31" height="85">
+                        <text id="1007:1184" name="Value" x="0" y="0" width="31" height="18" />
+                        <rounded-rectangle id="1007:1185" name="Bar" x="1.5" y="23" width="28" height="39" />
+                        <text id="1007:1186" name="Month" x="7" y="67" width="17" height="18" />
+                      </frame>
+                      <frame id="1007:1187" name="8월" x="109.80000305175781" y="31" width="33" height="89">
+                        <text id="1007:1188" name="Value" x="0" y="0" width="33" height="18" />
+                        <rounded-rectangle id="1007:1189" name="Bar" x="2.5" y="23" width="28" height="43" />
+                        <text id="1007:1190" name="Month" x="7.5" y="71" width="18" height="18" />
+                      </frame>
+                      <frame id="1007:1191" name="9월" x="166.20001220703125" y="47" width="31" height="73">
+                        <text id="1007:1192" name="Value" x="0" y="0" width="31" height="18" />
+                        <rounded-rectangle id="1007:1193" name="Bar" x="1.5" y="23" width="28" height="27" />
+                        <text id="1007:1194" name="Month" x="6.5" y="55" width="18" height="18" />
+                      </frame>
+                      <frame id="1007:1195" name="10월" x="220.60000610351562" y="18" width="33" height="102">
+                        <text id="1007:1196" name="Value" x="0" y="0" width="33" height="18" />
+                        <rounded-rectangle id="1007:1197" name="Bar" x="2.5" y="23" width="28" height="56" />
+                        <text id="1007:1198" name="Month" x="4.5" y="84" width="24" height="18" />
+                      </frame>
+                      <frame id="1007:1199" name="11월" x="277" y="8" width="31" height="112">
+                        <text id="1007:1200" name="Value" x="0" y="0" width="31" height="18" />
+                        <rounded-rectangle id="1007:1201" name="Bar" x="1.5" y="23" width="28" height="66" />
+                        <text id="1007:1202" name="Month" x="4.5" y="94" width="22" height="18" />
+                      </frame>
+                    </frame>
+                  </frame>
+                  <frame id="1007:1203" name="Chart Card" x="350" y="0" width="340" height="206">
+                    <frame id="1007:1204" name="Header" x="16" y="16" width="308" height="44">
+                      <text id="1007:1205" name="Title" x="0" y="0" width="89" height="21" />
+                      <text id="1007:1206" name="Subtitle" x="0" y="26" width="186" height="18" />
+                    </frame>
+                    <frame id="1007:1207" name="Chart Area" x="16" y="70" width="308" height="120">
+                      <rounded-rectangle id="1007:1208" name="Grid" x="0" y="92" width="308" height="1" />
+                      <rounded-rectangle id="1007:1209" name="Grid" x="0" y="54" width="308" height="1" />
+                      <rounded-rectangle id="1007:1210" name="Grid" x="0" y="16" width="308" height="1" />
+                      <vector id="1007:1211" name="Average" x="0" y="50.76363754272461" width="308" height="0.009999999776482582" />
+                      <vector id="1007:1212" name="Line" x="16.163265228271484" y="11.054545402526855" width="275.6734619140625" height="70.25454711914062" />
+                      <ellipse id="1007:1213" name="Point" x="12.663265228271484" y="66.35454559326172" width="7" height="7" />
+                      <text id="1007:1214" name="Month" x="-1.836734652519226" y="102" width="36" height="18" />
+                      <ellipse id="1007:1215" name="Point" x="67.79796600341797" y="57.19091033935547" width="7" height="7" />
+                      <text id="1007:1216" name="Month" x="53.29795837402344" y="102" width="36" height="18" />
+                      <ellipse id="1007:1217" name="Point" x="122.93266296386719" y="48.79090881347656" width="7" height="7" />
+                      <text id="1007:1218" name="Month" x="108.43265533447266" y="102" width="36" height="18" />
+                      <ellipse id="1007:1219" name="Point" x="178.06735229492188" y="77.80908966064453" width="7" height="7" />
+                      <text id="1007:1220" name="Month" x="163.56735229492188" y="102" width="36" height="18" />
+                      <ellipse id="1007:1221" name="Point" x="233.20205688476562" y="25.881818771362305" width="7" height="7" />
+                      <text id="1007:1222" name="Month" x="218.70204162597656" y="102" width="36" height="18" />
+                      <ellipse id="1007:1223" name="Point" x="288.33673095703125" y="7.5545454025268555" width="7" height="7" />
+                      <text id="1007:1224" name="Month" x="273.83673095703125" y="102" width="36" height="18" />
+                      <text id="1007:1225" name="Change" x="236.3775634765625" y="5.0545454025268555" width="31" height="18" />
+                      <text id="1007:1226" name="Drop" x="167.41427612304688" y="87.30908966064453" width="31" height="18" />
+                    </frame>
+                  </frame>
+                  <frame id="1007:1228" name="Chart Card" x="700" y="0" width="340" height="206">
+                    <frame id="1007:1229" name="Header" x="16" y="16" width="308" height="44">
+                      <text id="1007:1230" name="Title" x="0" y="0" width="127" height="21" />
+                      <text id="1007:1231" name="Subtitle" x="0" y="26" width="216" height="18" />
+                    </frame>
+                    <frame id="1007:1232" name="Chart Area" x="16" y="70" width="308" height="120">
+                      <frame id="1007:1233" name="Donut" x="33" y="5" width="110" height="110">
+                        <ellipse id="1007:1234" name="채팅 분석" x="0" y="0" width="110" height="110" />
+                        <ellipse id="1007:1235" name="그래프 생성" x="0" y="0" width="110" height="110" />
+                        <ellipse id="1007:1236" name="보고서 작성" x="0" y="0" width="110" height="110" />
+                        <ellipse id="1007:1237" name="기타" x="0" y="0" width="110" height="110" />
+                        <text id="1007:1238" name="Total" x="0" y="36" width="110" height="21" />
+                        <text id="1007:1239" name="Unit" x="0" y="57" width="110" height="18" />
+                      </frame>
+                      <frame id="1007:1240" name="Legend" x="168" y="9" width="107" height="102">
+                        <frame id="1007:1241" name="채팅 분석" x="0" y="0" width="97" height="18">
+                          <ellipse id="1007:1242" name="Dot" x="0" y="5.5" width="7" height="7" />
+                          <text id="1007:1243" name="Label" x="17" y="0" width="45" height="18" />
+                          <text id="1007:1244" name="Value" x="72" y="0" width="25" height="18" />
+                        </frame>
+                        <frame id="1007:1245" name="그래프 생성" x="0" y="28" width="107" height="18">
+                          <ellipse id="1007:1246" name="Dot" x="0" y="5.5" width="7" height="7" />
+                          <text id="1007:1247" name="Label" x="17" y="0" width="55" height="18" />
+                          <text id="1007:1248" name="Value" x="82" y="0" width="25" height="18" />
+                        </frame>
+                        <frame id="1007:1249" name="보고서 작성" x="0" y="56" width="106" height="18">
+                          <ellipse id="1007:1250" name="Dot" x="0" y="5.5" width="7" height="7" />
+                          <text id="1007:1251" name="Label" x="17" y="0" width="55" height="18" />
+                          <text id="1007:1252" name="Value" x="82" y="0" width="24" height="18" />
+                        </frame>
+                        <frame id="1007:1253" name="기타" x="0" y="84" width="72" height="18">
+                          <ellipse id="1007:1254" name="Dot" x="0" y="5.5" width="7" height="7" />
+                          <text id="1007:1255" name="Label" x="17" y="0" width="21" height="18" />
+                          <text id="1007:1256" name="Value" x="48" y="0" width="24" height="18" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                  <frame id="1007:1257" name="Chart Card" x="1050" y="0" width="340" height="206">
+                    <frame id="1007:1258" name="Header" x="16" y="16" width="308" height="44">
+                      <text id="1007:1259" name="Title" x="0" y="0" width="127" height="21" />
+                      <text id="1007:1260" name="Subtitle" x="0" y="26" width="215" height="18" />
+                    </frame>
+                    <frame id="1007:1261" name="Chart Area" x="16" y="70" width="308" height="120">
+                      <frame id="1007:1262" name="Legend" x="0" y="0" width="159" height="18">
+                        <frame id="1007:1263" name="생산팀" x="0" y="0" width="43" height="18">
+                          <ellipse id="1007:1264" name="Dot" x="0" y="5.5" width="7" height="7" />
+                          <text id="1007:1265" name="Label" x="12" y="0" width="31" height="18" />
+                        </frame>
+                        <frame id="1007:1266" name="품질팀" x="58" y="0" width="43" height="18">
+                          <ellipse id="1007:1267" name="Dot" x="0" y="5.5" width="7" height="7" />
+                          <text id="1007:1268" name="Label" x="12" y="0" width="31" height="18" />
+                        </frame>
+                        <frame id="1007:1269" name="설비팀" x="116" y="0" width="43" height="18">
+                          <ellipse id="1007:1270" name="Dot" x="0" y="5.5" width="7" height="7" />
+                          <text id="1007:1271" name="Label" x="12" y="0" width="31" height="18" />
+                        </frame>
+                      </frame>
+                      <frame id="1007:1272" name="Bars" x="0" y="28" width="308" height="92">
+                        <frame id="1007:1273" name="6월" x="0" y="40" width="28" height="52">
+                          <frame id="1007:1274" name="Stack" x="0" y="0" width="28" height="29">
+                            <rounded-rectangle id="1007:1275" name="설비팀" x="0" y="0" width="28" height="5" />
+                            <rounded-rectangle id="1007:1276" name="품질팀" x="0" y="5" width="28" height="9" />
+                            <rounded-rectangle id="1007:1277" name="생산팀" x="0" y="14" width="28" height="15" />
+                          </frame>
+                          <text id="1007:1278" name="Month" x="5" y="34" width="18" height="18" />
+                        </frame>
+                        <frame id="1007:1279" name="7월" x="56" y="36" width="28" height="56">
+                          <frame id="1007:1280" name="Stack" x="0" y="0" width="28" height="33">
+                            <rounded-rectangle id="1007:1281" name="설비팀" x="0" y="0" width="28" height="6" />
+                            <rounded-rectangle id="1007:1282" name="품질팀" x="0" y="6" width="28" height="10" />
+                            <rounded-rectangle id="1007:1283" name="생산팀" x="0" y="16" width="28" height="17" />
+                          </frame>
+                          <text id="1007:1284" name="Month" x="5.5" y="38" width="17" height="18" />
+                        </frame>
+                        <frame id="1007:1285" name="8월" x="112" y="32" width="28" height="60">
+                          <frame id="1007:1286" name="Stack" x="0" y="0" width="28" height="37">
+                            <rounded-rectangle id="1007:1287" name="설비팀" x="0" y="0" width="28" height="8" />
+                            <rounded-rectangle id="1007:1288" name="품질팀" x="0" y="8" width="28" height="11" />
+                            <rounded-rectangle id="1007:1289" name="생산팀" x="0" y="19" width="28" height="18" />
+                          </frame>
+                          <text id="1007:1290" name="Month" x="5" y="42" width="18" height="18" />
+                        </frame>
+                        <frame id="1007:1291" name="9월" x="168" y="46" width="28" height="46">
+                          <frame id="1007:1292" name="Stack" x="0" y="0" width="28" height="23">
+                            <rounded-rectangle id="1007:1293" name="설비팀" x="0" y="0" width="28" height="4" />
+                            <rounded-rectangle id="1007:1294" name="품질팀" x="0" y="4" width="28" height="6" />
+                            <rounded-rectangle id="1007:1295" name="생산팀" x="0" y="10" width="28" height="13" />
+                          </frame>
+                          <text id="1007:1296" name="Month" x="5" y="28" width="18" height="18" />
+                        </frame>
+                        <frame id="1007:1297" name="10월" x="224" y="20" width="28" height="72">
+                          <frame id="1007:1298" name="Stack" x="0" y="0" width="28" height="49">
+                            <rounded-rectangle id="1007:1299" name="설비팀" x="0" y="0" width="28" height="9" />
+                            <rounded-rectangle id="1007:1300" name="품질팀" x="0" y="9" width="28" height="16" />
+                            <rounded-rectangle id="1007:1301" name="생산팀" x="0" y="25" width="28" height="24" />
+                          </frame>
+                          <text id="1007:1302" name="Month" x="2" y="54" width="24" height="18" />
+                        </frame>
+                        <frame id="1007:1303" name="11월" x="280" y="11" width="28" height="81">
+                          <frame id="1007:1304" name="Stack" x="0" y="0" width="28" height="58">
+                            <rounded-rectangle id="1007:1305" name="설비팀" x="0" y="0" width="28" height="13" />
+                            <rounded-rectangle id="1007:1306" name="품질팀" x="0" y="13" width="28" height="18" />
+                            <rounded-rectangle id="1007:1307" name="생산팀" x="0" y="31" width="28" height="27" />
+                          </frame>
+                          <text id="1007:1308" name="Month" x="3" y="63" width="22" height="18" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1007:1374" name="Pagination" x="0" y="254" width="756" height="7">
+                <ellipse id="1007:1375" name="Dot/Active" x="362.5" y="0" width="7" height="7" />
+                <ellipse id="1007:1376" name="Dot" x="374.5" y="0" width="7" height="7" />
+                <ellipse id="1007:1377" name="Dot" x="386.5" y="0" width="7" height="7" />
+              </frame>
+            </frame>
+            <frame id="1007:1309" name="Actions" x="0" y="420" width="420" height="28">
+              <instance id="1007:1310" name="4개 그래프로 보고서 만들기" x="0" y="0" width="163" height="28" />
+              <instance id="1007:1311" name="다시 답변 받기" x="173" y="0" width="113" height="28" />
+              <instance id="1007:1312" name="데이터 표로 보기" x="296" y="0" width="124" height="28" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="1007:1313" name="Chat Input" x="0" y="733" width="756" height="158" />
+      </frame>
+      <text id="1007:1314" name="Disclaimer" x="661" y="981" width="196" height="18" />
+      <frame id="1007:1315" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1007:1316" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1007:1317" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1007:1318" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1007:1319" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1007:1322" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+    <frame id="1007:1378" name="light/ChatList-Credit-Report-Accordion" x="3180" y="100" width="1440" height="1024">
+      <instance id="1007:1379" name="Sidebar" x="0" y="0" width="76" height="1024" />
+      <frame id="1007:1380" name="Content" x="380" y="70" width="756" height="891">
+        <frame id="1007:1381" name="Conversation" x="0" y="0" width="756" height="708">
+          <frame id="1007:1382" name="User Turn" x="0" y="0" width="756" height="43">
+            <frame id="1007:1383" name="Chat Bubble" x="332" y="0" width="424" height="43">
+              <text id="1007:1384" name="Message" x="16" y="11" width="392" height="21" />
+            </frame>
+          </frame>
+          <frame id="1007:1385" name="AI Turn" x="0" y="68" width="756" height="557">
+            <frame id="1007:1386" name="AI Message Header" x="0" y="0" width="190" height="18">
+              <text id="1007:1387" name="Name" x="0" y="0" width="75" height="18" />
+              <text id="1007:1388" name="Meta" x="85" y="0" width="105" height="18" />
+            </frame>
+            <frame id="1007:1389" name="Thinking Step" x="0" y="33" width="131" height="18">
+              <ellipse id="1007:1390" name="Dot" x="0" y="5.5" width="7" height="7" />
+              <text id="1007:1391" name="Label" x="17" y="0" width="114" height="18" />
+            </frame>
+            <text id="1007:1392" name="Answer" x="0" y="66" width="756" height="63" />
+            <frame id="1007:1572" name="Chart Accordion" x="0" y="144" width="756" height="370">
+              <text id="1007:1573" name="Label" x="0" y="0" width="125" height="18" />
+              <frame id="1007:1395" name="Accordion Item/Open" x="0" y="28" width="756" height="183">
+                <frame id="1007:1574" name="Accordion Header" x="16" y="16" width="724" height="21">
+                  <frame id="1007:1396" name="Header" x="0" y="0" width="300" height="21">
+                    <text id="1007:1397" name="Title" x="0" y="0" width="101" height="21" />
+                    <text id="1007:1398" name="Subtitle" x="111" y="1.5" width="189" height="18" />
+                  </frame>
+                  <instance id="1007:1575" name="Chevron/Open" x="724" y="17.5" width="14" height="14" />
+                </frame>
+                <frame id="1007:1399" name="Chart Area" x="16" y="47" width="724" height="120">
+                  <frame id="1007:1400" name="6월" x="0" y="41" width="32" height="79">
+                    <text id="1007:1401" name="Value" x="0" y="0" width="32" height="18" />
+                    <rounded-rectangle id="1007:1402" name="Bar" x="2" y="23" width="28" height="33" />
+                    <text id="1007:1403" name="Month" x="7" y="61" width="18" height="18" />
+                  </frame>
+                  <frame id="1007:1404" name="7월" x="138.60000610351562" y="35" width="31" height="85">
+                    <text id="1007:1405" name="Value" x="0" y="0" width="31" height="18" />
+                    <rounded-rectangle id="1007:1406" name="Bar" x="1.5" y="23" width="28" height="39" />
+                    <text id="1007:1407" name="Month" x="7" y="67" width="17" height="18" />
+                  </frame>
+                  <frame id="1007:1408" name="8월" x="276.20001220703125" y="31" width="33" height="89">
+                    <text id="1007:1409" name="Value" x="0" y="0" width="33" height="18" />
+                    <rounded-rectangle id="1007:1410" name="Bar" x="2.5" y="23" width="28" height="43" />
+                    <text id="1007:1411" name="Month" x="7.5" y="71" width="18" height="18" />
+                  </frame>
+                  <frame id="1007:1412" name="9월" x="415.8000183105469" y="47" width="31" height="73">
+                    <text id="1007:1413" name="Value" x="0" y="0" width="31" height="18" />
+                    <rounded-rectangle id="1007:1414" name="Bar" x="1.5" y="23" width="28" height="27" />
+                    <text id="1007:1415" name="Month" x="6.5" y="55" width="18" height="18" />
+                  </frame>
+                  <frame id="1007:1416" name="10월" x="553.4000244140625" y="18" width="33" height="102">
+                    <text id="1007:1417" name="Value" x="0" y="0" width="33" height="18" />
+                    <rounded-rectangle id="1007:1418" name="Bar" x="2.5" y="23" width="28" height="56" />
+                    <text id="1007:1419" name="Month" x="4.5" y="84" width="24" height="18" />
+                  </frame>
+                  <frame id="1007:1420" name="11월" x="693" y="8" width="31" height="112">
+                    <text id="1007:1421" name="Value" x="0" y="0" width="31" height="18" />
+                    <rounded-rectangle id="1007:1422" name="Bar" x="1.5" y="23" width="28" height="66" />
+                    <text id="1007:1423" name="Month" x="4.5" y="94" width="22" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1007:1424" name="Accordion Item/Closed" x="0" y="221" width="756" height="43">
+                <frame id="1007:1577" name="Accordion Header" x="16" y="11" width="724" height="21">
+                  <frame id="1007:1425" name="Header" x="0" y="0" width="285" height="21">
+                    <text id="1007:1426" name="Title" x="0" y="0" width="89" height="21" />
+                    <text id="1007:1427" name="Subtitle" x="99" y="1.5" width="186" height="18" />
+                  </frame>
+                  <instance id="1007:1578" name="Chevron/Closed" x="710" y="3.5" width="14" height="14" />
+                </frame>
+                <frame id="1007:1428" name="Chart Area" x="16" y="47" width="724" height="120" hidden="true">
+                  <rounded-rectangle id="1007:1429" name="Grid" x="0" y="92" width="343" height="1" />
+                  <rounded-rectangle id="1007:1430" name="Grid" x="0" y="54" width="343" height="1" />
+                  <rounded-rectangle id="1007:1431" name="Grid" x="0" y="16" width="343" height="1" />
+                  <vector id="1007:1432" name="Average" x="0" y="50.76363754272461" width="343" height="0" />
+                  <vector id="1007:1433" name="Line" x="18" y="11.054545402526855" width="307" height="70.25454711914062" />
+                  <ellipse id="1007:1434" name="Point" x="14.5" y="66.35454559326172" width="7" height="7" />
+                  <text id="1007:1435" name="Month" x="0" y="102" width="36" height="18" />
+                  <ellipse id="1007:1436" name="Point" x="75.9000015258789" y="57.19091033935547" width="7" height="7" />
+                  <text id="1007:1437" name="Month" x="61.400001525878906" y="102" width="36" height="18" />
+                  <ellipse id="1007:1438" name="Point" x="137.3000030517578" y="48.79090881347656" width="7" height="7" />
+                  <text id="1007:1439" name="Month" x="122.80000305175781" y="102" width="36" height="18" />
+                  <ellipse id="1007:1440" name="Point" x="198.6999969482422" y="77.80908966064453" width="7" height="7" />
+                  <text id="1007:1441" name="Month" x="184.1999969482422" y="102" width="36" height="18" />
+                  <ellipse id="1007:1442" name="Point" x="260.1000061035156" y="25.881818771362305" width="7" height="7" />
+                  <text id="1007:1443" name="Month" x="245.60000610351562" y="102" width="36" height="18" />
+                  <ellipse id="1007:1444" name="Point" x="321.5" y="7.5545454025268555" width="7" height="7" />
+                  <text id="1007:1445" name="Month" x="307" y="102" width="36" height="18" />
+                  <text id="1007:1446" name="Change" x="265" y="5.0545454025268555" width="31" height="18" />
+                  <text id="1007:1447" name="Drop" x="188.1999969482422" y="87.30908966064453" width="31" height="18" />
+                </frame>
+              </frame>
+              <frame id="1007:1449" name="Accordion Item/Closed" x="0" y="274" width="756" height="43">
+                <frame id="1007:1580" name="Accordion Header" x="16" y="11" width="724" height="21">
+                  <frame id="1007:1450" name="Header" x="0" y="0" width="353" height="21">
+                    <text id="1007:1451" name="Title" x="0" y="0" width="127" height="21" />
+                    <text id="1007:1452" name="Subtitle" x="137" y="1.5" width="216" height="18" />
+                  </frame>
+                  <instance id="1007:1581" name="Chevron/Closed" x="710" y="3.5" width="14" height="14" />
+                </frame>
+                <frame id="1007:1453" name="Chart Area" x="16" y="47" width="724" height="120" hidden="true">
+                  <frame id="1007:1454" name="Donut" x="241" y="5" width="110" height="110">
+                    <ellipse id="1007:1455" name="채팅 분석" x="0" y="0" width="110" height="110" />
+                    <ellipse id="1007:1456" name="그래프 생성" x="0" y="0" width="110" height="110" />
+                    <ellipse id="1007:1457" name="보고서 작성" x="0" y="0" width="110" height="110" />
+                    <ellipse id="1007:1458" name="기타" x="0" y="0" width="110" height="110" />
+                    <text id="1007:1459" name="Total" x="0" y="36" width="110" height="21" />
+                    <text id="1007:1460" name="Unit" x="0" y="57" width="110" height="18" />
+                  </frame>
+                  <frame id="1007:1461" name="Legend" x="376" y="9" width="107" height="102">
+                    <frame id="1007:1462" name="채팅 분석" x="0" y="0" width="97" height="18">
+                      <ellipse id="1007:1463" name="Dot" x="0" y="5.5" width="7" height="7" />
+                      <text id="1007:1464" name="Label" x="17" y="0" width="45" height="18" />
+                      <text id="1007:1465" name="Value" x="72" y="0" width="25" height="18" />
+                    </frame>
+                    <frame id="1007:1466" name="그래프 생성" x="0" y="28" width="107" height="18">
+                      <ellipse id="1007:1467" name="Dot" x="0" y="5.5" width="7" height="7" />
+                      <text id="1007:1468" name="Label" x="17" y="0" width="55" height="18" />
+                      <text id="1007:1469" name="Value" x="82" y="0" width="25" height="18" />
+                    </frame>
+                    <frame id="1007:1470" name="보고서 작성" x="0" y="56" width="106" height="18">
+                      <ellipse id="1007:1471" name="Dot" x="0" y="5.5" width="7" height="7" />
+                      <text id="1007:1472" name="Label" x="17" y="0" width="55" height="18" />
+                      <text id="1007:1473" name="Value" x="82" y="0" width="24" height="18" />
+                    </frame>
+                    <frame id="1007:1474" name="기타" x="0" y="84" width="72" height="18">
+                      <ellipse id="1007:1475" name="Dot" x="0" y="5.5" width="7" height="7" />
+                      <text id="1007:1476" name="Label" x="17" y="0" width="21" height="18" />
+                      <text id="1007:1477" name="Value" x="48" y="0" width="24" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1007:1478" name="Accordion Item/Closed" x="0" y="327" width="756" height="43">
+                <frame id="1007:1583" name="Accordion Header" x="16" y="11" width="724" height="21">
+                  <frame id="1007:1479" name="Header" x="0" y="0" width="352" height="21">
+                    <text id="1007:1480" name="Title" x="0" y="0" width="127" height="21" />
+                    <text id="1007:1481" name="Subtitle" x="137" y="1.5" width="215" height="18" />
+                  </frame>
+                  <instance id="1007:1584" name="Chevron/Closed" x="710" y="3.5" width="14" height="14" />
+                </frame>
+                <frame id="1007:1482" name="Chart Area" x="16" y="47" width="724" height="120" hidden="true">
+                  <frame id="1007:1483" name="Legend" x="0" y="0" width="159" height="18">
+                    <frame id="1007:1484" name="생산팀" x="0" y="0" width="43" height="18">
+                      <ellipse id="1007:1485" name="Dot" x="0" y="5.5" width="7" height="7" />
+                      <text id="1007:1486" name="Label" x="12" y="0" width="31" height="18" />
+                    </frame>
+                    <frame id="1007:1487" name="품질팀" x="58" y="0" width="43" height="18">
+                      <ellipse id="1007:1488" name="Dot" x="0" y="5.5" width="7" height="7" />
+                      <text id="1007:1489" name="Label" x="12" y="0" width="31" height="18" />
+                    </frame>
+                    <frame id="1007:1490" name="설비팀" x="116" y="0" width="43" height="18">
+                      <ellipse id="1007:1491" name="Dot" x="0" y="5.5" width="7" height="7" />
+                      <text id="1007:1492" name="Label" x="12" y="0" width="31" height="18" />
+                    </frame>
+                  </frame>
+                  <frame id="1007:1493" name="Bars" x="0" y="28" width="724" height="92">
+                    <frame id="1007:1494" name="6월" x="0" y="40" width="28" height="52">
+                      <frame id="1007:1495" name="Stack" x="0" y="0" width="28" height="29">
+                        <rounded-rectangle id="1007:1496" name="설비팀" x="0" y="0" width="28" height="5" />
+                        <rounded-rectangle id="1007:1497" name="품질팀" x="0" y="5" width="28" height="9" />
+                        <rounded-rectangle id="1007:1498" name="생산팀" x="0" y="14" width="28" height="15" />
+                      </frame>
+                      <text id="1007:1499" name="Month" x="5" y="34" width="18" height="18" />
+                    </frame>
+                    <frame id="1007:1500" name="7월" x="139.1999969482422" y="36" width="28" height="56">
+                      <frame id="1007:1501" name="Stack" x="0" y="0" width="28" height="33">
+                        <rounded-rectangle id="1007:1502" name="설비팀" x="0" y="0" width="28" height="6" />
+                        <rounded-rectangle id="1007:1503" name="품질팀" x="0" y="6" width="28" height="10" />
+                        <rounded-rectangle id="1007:1504" name="생산팀" x="0" y="16" width="28" height="17" />
+                      </frame>
+                      <text id="1007:1505" name="Month" x="5.5" y="38" width="17" height="18" />
+                    </frame>
+                    <frame id="1007:1506" name="8월" x="278.3999938964844" y="32" width="28" height="60">
+                      <frame id="1007:1507" name="Stack" x="0" y="0" width="28" height="37">
+                        <rounded-rectangle id="1007:1508" name="설비팀" x="0" y="0" width="28" height="8" />
+                        <rounded-rectangle id="1007:1509" name="품질팀" x="0" y="8" width="28" height="11" />
+                        <rounded-rectangle id="1007:1510" name="생산팀" x="0" y="19" width="28" height="18" />
+                      </frame>
+                      <text id="1007:1511" name="Month" x="5" y="42" width="18" height="18" />
+                    </frame>
+                    <frame id="1007:1512" name="9월" x="417.5999755859375" y="46" width="28" height="46">
+                      <frame id="1007:1513" name="Stack" x="0" y="0" width="28" height="23">
+                        <rounded-rectangle id="1007:1514" name="설비팀" x="0" y="0" width="28" height="4" />
+                        <rounded-rectangle id="1007:1515" name="품질팀" x="0" y="4" width="28" height="6" />
+                        <rounded-rectangle id="1007:1516" name="생산팀" x="0" y="10" width="28" height="13" />
+                      </frame>
+                      <text id="1007:1517" name="Month" x="5" y="28" width="18" height="18" />
+                    </frame>
+                    <frame id="1007:1518" name="10월" x="556.7999877929688" y="20" width="28" height="72">
+                      <frame id="1007:1519" name="Stack" x="0" y="0" width="28" height="49">
+                        <rounded-rectangle id="1007:1520" name="설비팀" x="0" y="0" width="28" height="9" />
+                        <rounded-rectangle id="1007:1521" name="품질팀" x="0" y="9" width="28" height="16" />
+                        <rounded-rectangle id="1007:1522" name="생산팀" x="0" y="25" width="28" height="24" />
+                      </frame>
+                      <text id="1007:1523" name="Month" x="2" y="54" width="24" height="18" />
+                    </frame>
+                    <frame id="1007:1524" name="11월" x="696" y="11" width="28" height="81">
+                      <frame id="1007:1525" name="Stack" x="0" y="0" width="28" height="58">
+                        <rounded-rectangle id="1007:1526" name="설비팀" x="0" y="0" width="28" height="13" />
+                        <rounded-rectangle id="1007:1527" name="품질팀" x="0" y="13" width="28" height="18" />
+                        <rounded-rectangle id="1007:1528" name="생산팀" x="0" y="31" width="28" height="27" />
+                      </frame>
+                      <text id="1007:1529" name="Month" x="3" y="63" width="22" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1007:1530" name="Actions" x="0" y="529" width="420" height="28">
+              <instance id="1007:1531" name="4개 그래프로 보고서 만들기" x="0" y="0" width="163" height="28" />
+              <instance id="1007:1532" name="다시 답변 받기" x="173" y="0" width="113" height="28" />
+              <instance id="1007:1533" name="데이터 표로 보기" x="296" y="0" width="124" height="28" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="1007:1534" name="Chat Input" x="0" y="733" width="756" height="158" />
+      </frame>
+      <text id="1007:1535" name="Disclaimer" x="661" y="981" width="196" height="18" />
+      <frame id="1007:1536" name="System Controls" x="1265" y="20" width="163" height="28">
+        <frame id="1007:1537" name="Engine Status" x="0" y="0" width="163" height="28">
+          <instance id="1007:1538" name="Engine Status" x="0" y="5" width="95" height="18" />
+          <instance id="1007:1539" name="Toggle / Theme" x="103" y="0" width="60" height="28" />
+        </frame>
+      </frame>
+      <frame id="1007:1540" name="icon (숨김)" x="27.5" y="908" width="21" height="21" hidden="true" />
+      <ellipse id="1007:1543" name="Avatar (숨김)" x="22" y="958" width="32" height="32" hidden="true" />
+    </frame>
+  </section>
+</canvas>

@@ -1,0 +1,68 @@
+/*
+ * Figma Variables (파일 WW4sppG5H59Qlz6SuAEFn7) 에서 옮긴 디자인 토큰.
+ * Light 값만 정의되어 있음. 다크 모드 값은 디자인에 없어 정의하지 않음.
+ */
+:root {
+  /* Surface */
+  --surface-neutral-primary: #f4f6f9;
+  --surface-neutral-secondary: #ffffff;
+  --surface-neutral-tertiary: #f1f4f8;
+  --surface-neutral-strong: #6a6e72;
+  --surface-neutral-inverse: #1a1a1a;
+  --surface-brand-primary: #5b3fe8;
+  --surface-success-primary: #2e7d51;
+
+  /* Foreground */
+  --foreground-neutral-primary: #1c1c1c;
+  --foreground-neutral-secondary: #6a6e72;
+  --foreground-neutral-tertiary: #a2a4a7;
+  --foreground-neutral-inverse: #ffffff;
+  --foreground-primary-gradation-highlight-from: #a13d99;
+  --foreground-primary-gradation-highlight-to: #7042db;
+  --foreground-primary-gradation-heading-from: #121212;
+  --foreground-primary-gradation-heading-via: #241c52;
+  --foreground-primary-gradation-heading-to: #5733eb;
+
+  /* Border */
+  --border-neutral-primary: #dae3ef;
+  --border-neutral-secondary: #eaeaea;
+  --border-neutral-strong: #c2cddd;
+
+  /* Icon */
+  --icon-neutral-secondary: #6a6e72;
+  --icon-neutral-tertiary: #a2a4a7;
+  --icon-neutral-inverse: #ffffff;
+  --icon-neutral-on-strong: #f1f4f8;
+
+  /* Spacing */
+  --spacing-scale-05: 5px;
+  --spacing-scale-10: 10px;
+  --spacing-scale-15: 15px;
+  --spacing-scale-20: 20px;
+  --spacing-scale-25: 25px;
+
+  /* Radius */
+  --radius-container-medium: 12px;
+  --radius-control-large: 14px;
+  --radius-control-full: 9999px;
+
+  /* Elevation */
+  --elevation-raised-small: 0 1px 3px rgba(0, 0, 0, 0.22);
+
+  /*
+   * 차트 팔레트 (디자인에 전용 토큰이 없어 화면에서 쓰인 토큰을 의미 이름으로 재매핑).
+   * 조사 문서 R5 참고.
+   */
+  --chart-series-1: var(--surface-brand-primary);
+  --chart-series-2: var(--foreground-primary-gradation-heading-via);
+  --chart-series-3: var(--foreground-primary-gradation-highlight-from);
+  --chart-series-muted: var(--border-neutral-strong);
+  --chart-grid: var(--border-neutral-secondary);
+
+  /* Typography */
+  --font-family-base: 'Asta Sans', 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui,
+    sans-serif;
+
+  /* 포커스 링 — 디자인에 정의 없음(조사 문서 M4). 브랜드 색 기반 임시 규칙 */
+  --focus-ring: 0 0 0 2px var(--surface-neutral-secondary), 0 0 0 4px var(--surface-brand-primary);
+}

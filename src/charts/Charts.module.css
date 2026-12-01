@@ -1,0 +1,168 @@
+/* 공통 */
+.month {
+  color: var(--foreground-neutral-tertiary);
+  white-space: nowrap;
+}
+
+.dot {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+/* Figma: 열 폭 = max(막대 28, 값 라벨 폭), 막대-라벨 간격 5 */
+.barCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 28px;
+  height: 100%;
+  gap: var(--spacing-scale-05);
+}
+
+/* ① 막대 */
+.bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 120px;
+}
+
+.bar {
+  display: block;
+  width: 28px;
+  flex-shrink: 0;
+}
+
+.value {
+  color: var(--foreground-neutral-tertiary);
+  white-space: nowrap;
+}
+
+.valueStrong {
+  color: var(--foreground-neutral-primary);
+}
+
+/* ② 선 */
+.line {
+  width: 100%;
+  height: 120px;
+}
+
+.line svg {
+  display: block;
+  overflow: visible;
+}
+
+.axis {
+  font-size: 12px;
+  font-weight: 500;
+  fill: var(--foreground-neutral-tertiary);
+}
+
+.annotation {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ③ 도넛 */
+.donutWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  height: 120px;
+}
+
+.donut {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  flex-shrink: 0;
+}
+
+.donut svg {
+  display: block;
+}
+
+.donutCenter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.donutTotal {
+  color: var(--foreground-neutral-primary);
+}
+
+.donutUnit {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.legendList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+
+/* Figma: 점 · 라벨 · 비율이 각자 내용 폭, 간격 10 (열 정렬 없음) */
+.legendList li {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+}
+
+.legendLabel {
+  color: var(--foreground-neutral-secondary);
+  white-space: nowrap;
+}
+
+.legendValue {
+  color: var(--foreground-neutral-primary);
+}
+
+/* ④ 누적 막대 */
+.stacked {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 120px;
+}
+
+.legendRow {
+  display: flex;
+  gap: var(--spacing-scale-15);
+  list-style: none;
+}
+
+.legendRow li {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-05);
+  color: var(--foreground-neutral-secondary);
+}
+
+.stackBars {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  min-height: 0;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 28px;
+}
+
+.stack span {
+  display: block;
+}

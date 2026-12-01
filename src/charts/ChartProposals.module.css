@@ -1,0 +1,149 @@
+/* 차트 카드 */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-10);
+  min-width: 0;
+  padding: var(--spacing-scale-15);
+  background: var(--surface-neutral-primary);
+  border: 1px solid var(--border-neutral-primary);
+  border-radius: var(--radius-container-medium);
+}
+
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-05);
+}
+
+.title {
+  color: var(--foreground-neutral-primary);
+}
+
+.subtitle {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.sectionTitle {
+  color: var(--foreground-neutral-secondary);
+}
+
+/* ── 2×2 그리드 ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-scale-10);
+}
+
+/* ── 캐러셀 ── */
+.carousel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-10);
+}
+
+.carouselHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.carouselNav {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+}
+
+.counter {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.viewport {
+  overflow: hidden;
+}
+
+.track {
+  display: flex;
+  gap: var(--spacing-scale-10);
+  /* 전환 시간 — 디자인 정의 없음, 임시 값 */
+  transition: transform 300ms ease;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-scale-05);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--chart-series-muted);
+}
+
+.dotActive {
+  background: var(--chart-series-1);
+}
+
+/* ── 아코디언 ── */
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-10);
+}
+
+.item {
+  background: var(--surface-neutral-primary);
+  border: 1px solid var(--border-neutral-primary);
+  border-radius: var(--radius-container-medium);
+}
+
+.itemHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-scale-10);
+  width: 100%;
+  padding: var(--spacing-scale-10) var(--spacing-scale-15);
+  border-radius: var(--radius-container-medium);
+  text-align: left;
+}
+
+.itemOpen .itemHeader {
+  padding-top: var(--spacing-scale-15);
+}
+
+.itemTitles {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-scale-10);
+  min-width: 0;
+}
+
+.itemTitles .subtitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chevron {
+  color: var(--icon-neutral-secondary);
+  transition: transform 200ms ease;
+}
+
+/* 헤더 하단 패딩(10)이 헤더-차트 간격 역할 → 패널 상단 패딩 없음 (Figma 열린 항목 높이 183) */
+.panel {
+  padding: 0 var(--spacing-scale-15) var(--spacing-scale-15);
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .itemTitles {
+    flex-direction: column;
+    gap: 0;
+  }
+}

@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="28" viewBox="0 0 60 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Toggle">
+<path d="M14 0.5H46C53.4558 0.500001 59.5 6.54416 59.5 14C59.5 21.4558 53.4558 27.5 46 27.5H14C6.54416 27.5 0.5 21.4558 0.5 14C0.5 6.54416 6.54416 0.5 14 0.5Z" fill="#F1F4F8"/>
+<path d="M14 0.5H46C53.4558 0.500001 59.5 6.54416 59.5 14C59.5 21.4558 53.4558 27.5 46 27.5H14C6.54416 27.5 0.5 21.4558 0.5 14C0.5 6.54416 6.54416 0.5 14 0.5Z" stroke="#EAEAEA"/>
+<g id="Icon/sun" clip-path="url(#clip0_0_31)">
+<path id="Vector" d="M22 14C22 15.6569 20.6569 17 19 17C17.3431 17 16 15.6569 16 14C16 12.3431 17.3431 11 19 11C20.6569 11 22 12.3431 22 14Z" stroke-width="1.5" stroke="#A2A4A7"/>
+<path id="Vector_2" d="M19 7.6V8.9M19 19.1V20.4M14.5 9.5L15.4 10.4M22.6 17.6L23.5 18.5M12.6 14H13.9M24.1 14H25.4M14.5 18.5L15.4 17.6M22.6 10.4L23.5 9.5" stroke-width="1.5" stroke-linecap="round" stroke="#A2A4A7"/>
+</g>
+<circle id="Knob" cx="43" cy="14" r="11" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_31">
+<rect width="16" height="16" fill="white" transform="translate(11 6)"/>
+</clipPath>
+</defs>
+</svg>

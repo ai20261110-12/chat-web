@@ -1,0 +1,65 @@
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 10;
+  width: 76px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-scale-15);
+  padding-top: var(--spacing-scale-25);
+  background: var(--surface-neutral-secondary);
+  border-right: 1px solid var(--border-neutral-secondary);
+}
+
+/* Logo (1003:314) */
+.logo {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: var(--radius-container-medium);
+  background: var(--surface-neutral-inverse);
+}
+
+.logoMark {
+  position: absolute;
+  top: 25.61%;
+  left: 29.86%;
+  display: block;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-scale-15);
+  list-style: none;
+}
+
+.nav li {
+  display: flex;
+}
+
+/* 활성 메뉴 — 화면에서 인스턴스 오버라이드로 표현된 상태 */
+.active {
+  background: var(--surface-neutral-tertiary);
+}
+
+@media (max-width: 640px) {
+  .sidebar {
+    inset: auto 0 0 0;
+    width: auto;
+    height: 56px;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 0;
+    border-right: 0;
+    border-top: 1px solid var(--border-neutral-secondary);
+  }
+
+  .nav {
+    flex-direction: row;
+  }
+}

@@ -1,0 +1,57 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  height: 112px;
+  min-width: 0;
+  padding: var(--spacing-scale-15);
+  text-align: left;
+  background: var(--surface-neutral-secondary);
+  border: 1px solid var(--border-neutral-primary);
+  border-radius: var(--radius-container-medium);
+  color: var(--foreground-neutral-secondary);
+  transition: border-color 120ms ease, color 120ms ease;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.line {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Hover — 디자인 정의 없음, 임시 규칙 */
+.clickable:hover {
+  border-color: var(--border-neutral-strong);
+  color: var(--foreground-neutral-primary);
+}
+
+/* Card/Prompt State=Disabled 스타일 */
+.muted {
+  border-color: var(--border-neutral-secondary);
+  color: var(--foreground-neutral-tertiary);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 420px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

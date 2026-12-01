@@ -1,0 +1,5 @@
+node_modules
+dist
+*.local
+# 로컬 미리보기 설정 (PC 별 절대 경로 포함)
+.claude/
